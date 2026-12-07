@@ -1,0 +1,22 @@
+{
+  "https://data.opencity.in/dataset/karnataka-crime-data-2025": {
+    "status": 403,
+    "len": 5481
+  },
+  "https://data.opencity.in/dataset/karnataka-crime-data-2024": {
+    "status": 403,
+    "len": 5481
+  },
+  "https://data.opencity.in/dataset/karnataka-crime-data-2023": {
+    "status": 403,
+    "len": 5483
+  },
+  "https://data.opencity.in/dataset/karnataka-crime-data-2022": {
+    "status": 403,
+    "len": 5483
+  },
+  "https://data.opencity.in/dataset?q=Karnataka+Crime": {
+    "status": 403,
+    "len": 5464
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "Karnataka Crime": {
+    "error": "403 Client Error: Forbidden for url: https://data.opencity.in/api/3/action/package_search?q=Karnataka+Crime&rows=25"
+  },
+  "Bagalkot": {
+    "error": "403 Client Error: Forbidden for url: https://data.opencity.in/api/3/action/package_search?q=Bagalkot&rows=25"
+  },
+  "Police Karnataka": {
+    "error": "403 Client Error: Forbidden for url: https://data.opencity.in/api/3/action/package_search?q=Police+Karnataka&rows=25"
+  }
+}

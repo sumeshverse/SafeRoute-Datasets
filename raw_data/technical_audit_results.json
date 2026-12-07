@@ -1,0 +1,409 @@
+{
+  "task1_ml_master": {
+    "csv_rows": 12175,
+    "xlsx_rows": 12175,
+    "csv_matches_xlsx_shape_cols": true,
+    "unique_record_ids": 12175,
+    "unique_road_segment_ids": 2435,
+    "all_segments_have_5_periods": true,
+    "all_is_synthetic_false": true,
+    "all_record_type_actual": true,
+    "synthetic_sheet_rows": 1000,
+    "synthetic_sheet_all_true": true,
+    "null_columns": {
+      "streetlight_numeric_observed": 12175,
+      "user_safety_rating_avg": 12175
+    },
+    "max_risk_formula_discrepancy": 0.01,
+    "risk_min": 5.43,
+    "risk_max": 89.53,
+    "risk_mean": 37.5557,
+    "risk_std": 11.1496,
+    "segments_with_nonzero_crime_500m": 672,
+    "segments_with_zero_crime_500m": 1763
+  },
+  "task4_5_district_context": {
+    "district_columns": [
+      "district_context_avg_monthly_ipc",
+      "district_context_avg_monthly_molestation",
+      "district_context_avg_monthly_rape",
+      "district_context_avg_monthly_theft"
+    ],
+    "district_context_values_constant_across_segments": {
+      "district_context_avg_monthly_ipc": true,
+      "district_context_avg_monthly_molestation": true,
+      "district_context_avg_monthly_rape": true,
+      "district_context_avg_monthly_theft": true
+    },
+    "district_context_values": {
+      "district_context_avg_monthly_ipc": [
+        186.09
+      ],
+      "district_context_avg_monthly_molestation": [
+        10.21
+      ],
+      "district_context_avg_monthly_rape": [
+        0.76
+      ],
+      "district_context_avg_monthly_theft": [
+        21.32
+      ]
+    },
+    "expected_ksp_2024_2026_avg_ipc": 186.09,
+    "max_historical_incident_count_500m": 4,
+    "district_totals_mixed_into_street_counts": false
+  },
+  "task6_7_incidents": {
+    "total_incidents": 17,
+    "geolocated_in_excel": 12,
+    "geolocated_in_geojson": 12,
+    "all_source_urls_in_raw_archive": true,
+    "incidents_in_urban_bbox": 10,
+    "incidents_outside_urban_inside_district": 2,
+    "duplicate_coordinate_centroids": {
+      "(16.165288, 75.660343)": 2,
+      "(16.183917, 75.623387)": 2
+    },
+    "details": [
+      {
+        "crime_id": "BGK_MEDIA_2026_001",
+        "locality": "Vidyagiri Engineering College Circle",
+        "time_period": "Night",
+        "incident_date": "2026-09-06",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.174199,
+        "lon": 75.659264,
+        "dist_from_vidyagiri_circle_m": 0.0,
+        "in_urban_bbox": true,
+        "in_district_bbox": true,
+        "spatial_granularity": "Landmark-Level",
+        "verification_status": "Media-Reported (Police Action Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2026_002",
+        "locality": "Bagalkot District Hospital, Navanagar",
+        "time_period": "Late Night",
+        "incident_date": "2026-05-04",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.165288,
+        "lon": 75.660343,
+        "dist_from_vidyagiri_circle_m": 997.5,
+        "in_urban_bbox": true,
+        "in_district_bbox": true,
+        "spatial_granularity": "Landmark-Level",
+        "verification_status": "Media-Reported (FIR Registered at Women PS)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2025_001",
+        "locality": "Bagalkot District Hospital, Navanagar",
+        "time_period": "Late Night",
+        "incident_date": "2025-06-14",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.165288,
+        "lon": 75.660343,
+        "dist_from_vidyagiri_circle_m": 997.5,
+        "in_urban_bbox": true,
+        "in_district_bbox": true,
+        "spatial_granularity": "Landmark-Level",
+        "verification_status": "Media-Reported (Police Investigation Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2026_003",
+        "locality": "Sector 26, Navanagar",
+        "time_period": "Late Night",
+        "incident_date": "2026-11-06",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.159114,
+        "lon": 75.657064,
+        "dist_from_vidyagiri_circle_m": 1693.8,
+        "in_urban_bbox": true,
+        "in_district_bbox": true,
+        "spatial_granularity": "Locality-Level (Sector Centroid)",
+        "verification_status": "Media-Reported (Police Investigation Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2025_002",
+        "locality": "Sector 52, Navanagar",
+        "time_period": "Daytime (Unspecified)",
+        "incident_date": "2025-08-01",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.156759,
+        "lon": 75.648513,
+        "dist_from_vidyagiri_circle_m": 2253.7,
+        "in_urban_bbox": true,
+        "in_district_bbox": true,
+        "spatial_granularity": "Locality-Level (Sector Centroid)",
+        "verification_status": "Media-Reported (Police Complaint Filed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2025_003",
+        "locality": "Navanagar",
+        "time_period": "Time Not Specified",
+        "incident_date": "2025-12-20",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.161593,
+        "lon": 75.654414,
+        "dist_from_vidyagiri_circle_m": 1494.4,
+        "in_urban_bbox": true,
+        "in_district_bbox": true,
+        "spatial_granularity": "Locality-Level (Suburb Centroid)",
+        "verification_status": "Media-Reported (FIR & Arrests Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2026_004",
+        "locality": "Old Bagalkot (Pankha Masjid Area); Sec 163 BNSS extended to Navanagar & Vidyagiri",
+        "time_period": "Night",
+        "incident_date": "2026-02-19",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.185976,
+        "lon": 75.69682,
+        "dist_from_vidyagiri_circle_m": 4219.0,
+        "in_urban_bbox": true,
+        "in_district_bbox": true,
+        "spatial_granularity": "Locality-Level (Old City Area)",
+        "verification_status": "Media-Reported (8 Arrests & Sec 163 BNSS Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2026_005",
+        "locality": "Old Bagalkot City",
+        "time_period": "Time Not Specified",
+        "incident_date": "2026-02-20",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.185,
+        "lon": 75.696,
+        "dist_from_vidyagiri_circle_m": 4102.8,
+        "in_urban_bbox": true,
+        "in_district_bbox": true,
+        "spatial_granularity": "Locality-Level (Old City Area)",
+        "verification_status": "Media-Reported (Police Intervention Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2026_006",
+        "locality": "Gaddanakeri Cross",
+        "time_period": "Time Not Specified",
+        "incident_date": "2026-03-28",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.183917,
+        "lon": 75.623387,
+        "dist_from_vidyagiri_circle_m": 3980.8,
+        "in_urban_bbox": true,
+        "in_district_bbox": true,
+        "spatial_granularity": "Locality-Level (Gaddanakeri Node)",
+        "verification_status": "Media-Reported (Police Case Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2026_007",
+        "locality": "Gaddanakeri Cross",
+        "time_period": "Night",
+        "incident_date": "2026-09-17",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.183917,
+        "lon": 75.623387,
+        "dist_from_vidyagiri_circle_m": 3980.8,
+        "in_urban_bbox": true,
+        "in_district_bbox": true,
+        "spatial_granularity": "Locality-Level (Gaddanakeri Node)",
+        "verification_status": "Media-Reported (Arrest Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2025_004",
+        "locality": "Kerur Town",
+        "time_period": "Time Not Specified",
+        "incident_date": "2025-10-23",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.0148,
+        "lon": 75.54766,
+        "dist_from_vidyagiri_circle_m": 21361.7,
+        "in_urban_bbox": false,
+        "in_district_bbox": true,
+        "spatial_granularity": "Town-Level (Police Station Coordinate)",
+        "verification_status": "Media-Reported (Police Case Registered)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2026_008",
+        "locality": "Sangam Cross (National Highway), Hungund Taluk",
+        "time_period": "Time Not Specified",
+        "incident_date": "2026-01-11",
+        "source_url_verified_in_raw": true,
+        "has_coord": true,
+        "lat": 16.0667,
+        "lon": 76.06036,
+        "dist_from_vidyagiri_circle_m": 44482.3,
+        "in_urban_bbox": false,
+        "in_district_bbox": true,
+        "spatial_granularity": "Taluk/Town-Level (Police Station Coordinate)",
+        "verification_status": "Media-Reported (FIR & CCTV Probe Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2025_005",
+        "locality": "Unnamed Village, Bagalkot District",
+        "time_period": "Time Not Specified",
+        "incident_date": "2025-06-15",
+        "source_url_verified_in_raw": true,
+        "has_coord": false,
+        "lat": null,
+        "lon": null,
+        "dist_from_vidyagiri_circle_m": null,
+        "in_urban_bbox": false,
+        "in_district_bbox": false,
+        "spatial_granularity": "District-Level (Not Geolocated)",
+        "verification_status": "Media-Reported (Arrest Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2025_006",
+        "locality": "Unnamed Residential School, Bagalkot District",
+        "time_period": "Time Not Specified",
+        "incident_date": "2025-06-01",
+        "source_url_verified_in_raw": true,
+        "has_coord": false,
+        "lat": null,
+        "lon": null,
+        "dist_from_vidyagiri_circle_m": null,
+        "in_urban_bbox": false,
+        "in_district_bbox": false,
+        "spatial_granularity": "District-Level (Not Geolocated)",
+        "verification_status": "Media-Reported (POCSO Case Booked)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2026_009",
+        "locality": "Multiple Localities, Bagalkot District",
+        "time_period": "Time Not Specified",
+        "incident_date": "2026-01-26",
+        "source_url_verified_in_raw": true,
+        "has_coord": false,
+        "lat": null,
+        "lon": null,
+        "dist_from_vidyagiri_circle_m": null,
+        "in_urban_bbox": false,
+        "in_district_bbox": false,
+        "spatial_granularity": "District-Level (Not Geolocated)",
+        "verification_status": "Media-Reported (Arrests Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2024_001",
+        "locality": "Bagalkot District (Village Not Named)",
+        "time_period": "Time Not Specified",
+        "incident_date": "2024-07-16",
+        "source_url_verified_in_raw": true,
+        "has_coord": false,
+        "lat": null,
+        "lon": null,
+        "dist_from_vidyagiri_circle_m": null,
+        "in_urban_bbox": false,
+        "in_district_bbox": false,
+        "spatial_granularity": "District-Level (Not Geolocated)",
+        "verification_status": "Media-Reported (3 Arrests Confirmed)"
+      },
+      {
+        "crime_id": "BGK_MEDIA_2026_010",
+        "locality": "Bagalkot-Maharashtra Border Area",
+        "time_period": "Time Not Specified",
+        "incident_date": "2026-10-07",
+        "source_url_verified_in_raw": true,
+        "has_coord": false,
+        "lat": null,
+        "lon": null,
+        "dist_from_vidyagiri_circle_m": null,
+        "in_urban_bbox": false,
+        "in_district_bbox": false,
+        "spatial_granularity": "District-Level (Not Geolocated)",
+        "verification_status": "Media-Reported (Official Undercover Operation)"
+      }
+    ]
+  },
+  "task8_10_roads_and_duplicates": {
+    "road_geojson_count": 2435,
+    "road_excel_count": 2435,
+    "unique_osm_way_ids": 2435,
+    "unique_road_segment_ids": 2435,
+    "zero_length_segments": [],
+    "lat_range": [
+      16.135516,
+      16.219213
+    ],
+    "lon_range": [
+      75.607201,
+      75.75436
+    ],
+    "invalid_vertex_count": 0,
+    "exact_duplicate_geometries": 0,
+    "shared_start_end_node_pairs": 12,
+    "shared_incident_source_urls": {
+      "https://www.thenewsminute.com/karnataka/karnataka-lathicharge-in-bagalkot-a-day-after-stones-thrown-at-shivaji-procession": 2
+    },
+    "unique_poi_ids": 154,
+    "duplicate_poi_name_coords": {}
+  },
+  "task9_temporal": {
+    "incident_time_period_counts": {
+      "Night": 3,
+      "Late Night": 3,
+      "Daytime (Unspecified)": 1,
+      "Time Not Specified": 10
+    },
+    "geolocated_incident_time_period_counts": {
+      "Night": 3,
+      "Late Night": 3,
+      "Daytime (Unspecified)": 1,
+      "Time Not Specified": 5
+    },
+    "ml_time_exposure_weights": {
+      "Afternoon": 0.25,
+      "Evening": 0.55,
+      "Late Night": 1.0,
+      "Morning": 0.2,
+      "Night": 0.85
+    },
+    "ml_mean_risk_by_period": {
+      "Afternoon": 32.08,
+      "Evening": 37.45,
+      "Late Night": 44.72,
+      "Morning": 31.55,
+      "Night": 41.98
+    }
+  },
+  "task11_ml_suitability": {
+    "feature_correlations_with_risk_score": {
+      "length_m": -0.1264,
+      "connectivity_count": -0.1521,
+      "time_exposure_weight": 0.4691,
+      "historical_incident_count_500m": 0.4419,
+      "crime_frequency_weighted_500m": 0.5499,
+      "distance_from_police_station_m": 0.3129,
+      "distance_from_hospital_m": 0.3923,
+      "distance_from_transit_m": 0.2321,
+      "nearby_poi_count_300m": -0.3044,
+      "lighting_uncertainty_factor": 0.4664,
+      "road_isolation_score": 0.6347,
+      "safety_risk_score": 1.0
+    },
+    "constant_numeric_features": [
+      "streetlight_status",
+      "streetlight_numeric_observed",
+      "user_safety_rating_avg",
+      "user_report_count",
+      "district_context_avg_monthly_ipc",
+      "district_context_avg_monthly_molestation",
+      "district_context_avg_monthly_rape",
+      "district_context_avg_monthly_theft",
+      "spatial_granularity",
+      "is_synthetic",
+      "record_type"
+    ],
+    "all_null_features": [
+      "streetlight_numeric_observed",
+      "user_safety_rating_avg"
+    ]
+  }
+}

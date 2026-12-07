@@ -1,0 +1,44 @@
+{
+  "bagalkot_nic_police": {
+    "status_code": 200,
+    "final_url": "https://bagalkot.nic.in/en/police/",
+    "content_type": "text/html; charset=UTF-8",
+    "length": 118605
+  },
+  "bagalkot_nic_home": {
+    "status_code": 200,
+    "final_url": "https://bagalkot.nic.in/en/",
+    "content_type": "text/html; charset=UTF-8",
+    "length": 179253
+  },
+  "ksp_scrb": {
+    "status_code": 200,
+    "final_url": "https://ksp.karnataka.gov.in/info-2/SCRB/en",
+    "content_type": "text/html; charset=UTF-8",
+    "length": 3273
+  },
+  "ksp_home": {
+    "status_code": 200,
+    "final_url": "https://ksp.karnataka.gov.in/english",
+    "content_type": "text/html; charset=UTF-8",
+    "length": 243066
+  },
+  "ncrb_home": {
+    "error": "HTTPSConnectionPool(host='ncrb.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  },
+  "ncrb_cii_2022": {
+    "error": "HTTPSConnectionPool(host='ncrb.gov.in', port=443): Max retries exceeded with url: /crime-in-india-table-addtional-table-and-chapter-contents.html (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  },
+  "dataful_distcrimes": {
+    "status_code": 200,
+    "final_url": "https://distcrimes.dataful.in/",
+    "content_type": "text/html; charset=utf-8",
+    "length": 272588
+  },
+  "data_gov_in_search": {
+    "status_code": 200,
+    "final_url": "https://www.data.gov.in/backend/dmspublic/v1/resources?format=json&limit=20&filters%5Btitle%5D=crime%20against%20women%20karnataka",
+    "content_type": "application/json",
+    "length": 65581
+  }
+}

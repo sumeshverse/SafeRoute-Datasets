@@ -1,0 +1,58 @@
+{
+  "ksp_crimes": {
+    "status": 200,
+    "len": 122756,
+    "files": []
+  },
+  "ksp_caw": {
+    "status": 200,
+    "len": 123783,
+    "files": []
+  },
+  "ksp_monthly": {
+    "status": 200,
+    "len": 133944,
+    "files": [
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20JANUARY%20-%202026.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20FEBRUARY%20-%202026.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20MARCH%20-%202026.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20APRIL%20-%202026.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20MAY%20-%202026.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20JUNE%20-%202026.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20JULY%20-%202026.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20AUGUST%20-%202026.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-SEPTEMBER%202026.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20OCTOBER%20-%202026.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20JANUARY%20-%202025.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20FEBRUARY%20-%202025.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20MARCH%20-%202025.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20APRIL%20-%202025.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20MAY%20-%202025-1.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20JUNE%20-%202025.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20JULY%20-%202025.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20AUGUST%20-%202025.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/SEPTEMBER%20-%20REVIEW%20-%202025.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/OCTOBER%20-%20REVIEW%20-%202025.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20NOVEMBER-2025.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20DECEMBER%20-Modified%202025.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20JANUARY%20-%202024.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20FEBRUARY%20-%202024.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/MARCH%20-%20REVIEW%20-%202024-1.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/APRIL%20REVIEW-1.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/MAY%20REVIEW%202024.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20JUNE%20-%202024.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20JULY%20-%202024.pdf",
+      "https://ksp.karnataka.gov.in/storage/pdf-files/CRIME%20REVIEW%20-%20AUGUST%20-%202024.pdf"
+    ]
+  },
+  "ksp_firsearch": {
+    "status": 200,
+    "len": 123333,
+    "files": []
+  },
+  "ksp_fircases": {
+    "status": 200,
+    "len": 121664,
+    "files": []
+  }
+}

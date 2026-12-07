@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "url": "https://distcrimes.dataful.in/datasets/1/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise Crimes against Children by Crime Head \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 2,
+    "url": "https://distcrimes.dataful.in/datasets/2/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise Crimes against Women by Crime Head \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 3,
+    "url": "https://distcrimes.dataful.in/datasets/3/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise Cyber Crime Cases by Crime Head \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 4,
+    "url": "https://distcrimes.dataful.in/datasets/4/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise IPC/BNS Crimes by Crime Head (2017 to 2020) \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 5,
+    "url": "https://distcrimes.dataful.in/datasets/5/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise IPC/BNS Crimes by Crime Head (2021 to 2024) \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 6,
+    "url": "https://distcrimes.dataful.in/datasets/6/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise IPC/BNS Crimes by Crime Head (2001 to 2016) \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 7,
+    "url": "https://distcrimes.dataful.in/datasets/7/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise IPC/BNS Crimes by Juveniles by Crime Head (2020 to 2024) \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 8,
+    "url": "https://distcrimes.dataful.in/datasets/8/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise IPC/BNS Crimes by Juveniles by Crime Head (2017 to 2019) \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 9,
+    "url": "https://distcrimes.dataful.in/datasets/9/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise SLL Crimes by Juveniles by Crime Head \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 10,
+    "url": "https://distcrimes.dataful.in/datasets/10/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise Missing Persons by Age and Gender \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 11,
+    "url": "https://distcrimes.dataful.in/datasets/11/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise Crimes against SCs by Crime Head \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 12,
+    "url": "https://distcrimes.dataful.in/datasets/12/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise SLL Crimes by Crime Head \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 13,
+    "url": "https://distcrimes.dataful.in/datasets/13/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise Crimes against STs by Crime Head \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 14,
+    "url": "https://distcrimes.dataful.in/datasets/14/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise Total IPC/BNS Crimes \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  },
+  {
+    "id": 15,
+    "url": "https://distcrimes.dataful.in/datasets/15/",
+    "status": 200,
+    "title": "NCRB - District Wise Crime Data: Year, State and District wise Total SLL Crimes \u00b7 District Crimes",
+    "dl_links": [],
+    "rsc_urls": []
+  }
+]

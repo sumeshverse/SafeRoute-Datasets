@@ -1,0 +1,861 @@
+{
+ "title": "India Crime Data: NCRB Statistics & News",
+ "id": "USER/crimebase",
+ "licenses": [
+  {
+   "name": "other"
+  }
+ ],
+ "subtitle": "Clean state-by-year India crime statistics, every number linked to its source",
+ "keywords": [
+  "india",
+  "crime",
+  "government",
+  "news",
+  "law"
+ ],
+ "cover": "kaggle/clean-cover.png",
+ "expectedUpdateFrequency": "daily",
+ "userSpecifiedSources": "National Crime Records Bureau (ncrb.gov.in), Ministry of Home Affairs, Government of India: Crime in India, Accidental Deaths & Suicides in India, Prison Statistics and additional tables, read from the live site and from the Internet Archive Wayback Machine (web.archive.org), including files since removed. Also Bureau of Police Research & Development, National Human Rights Commission, National Commission for Women, National Commission for Protection of Child Rights, Ministry of Road Transport & Highways, Narcotics Control Bureau and Ministry of Home Affairs documents. News: public RSS feeds of The Hindu, The Times of India, Hindustan Times, NDTV, News18, India Today, Deccan Chronicle, Scroll and other Indian outlets. Place-to-state lookup: GeoNames (geonames.org, CC BY 4.0). Collection code and the full list of upstreams: https://github.com/chandranshB/CrimeBase (SOURCES.md).",
+ "description": "# India crime data you can trace\n\nOfficial crime statistics from India's **National Crime Records Bureau (NCRB)**, cleaned into one tidy table and linked to the exact document each number came from, plus classified crime-news metadata. Rebuilt automatically every day.\n\n## Start here\n| File | What it is |\n|---|---|\n| `crime_state_year.csv` | **The clean table.** One row per state/UT x year x crime head x measure (cases registered, persons arrested, convicted, victims ...). Only numbers that add up: state rows against NCRB's own all-India figure, or the districts of a state against NCRB's own state total (`source` says which). Duplicates across files collapsed; disagreements flagged in `disputed`. 2001-2022. |\n| `crime_india_year.csv` | The same for **all of India**: NCRB's national crime-head tables plus the all-India row of every state table, so 2001-2015 and 2018 onward join up. |\n| `documents.csv` | Every source document: title, publisher, original URL, Internet Archive permalink, and how many numbers it gave. Join on `file`. |\n| `facts.parquet` | Everything NCRB's Excel tables contain, and its PDF tables whenever their columns add up, one number per row (states, districts, cities, crime heads), with metric, category, year, `qc` flag and full provenance. About 8.7 million rows. |\n| `news.parquet`, `news_events.parquet` | Crime stories from Indian news feeds: category, state, district, victim group, stage of the case, link, one-line summary; and one row per distinct event. |\n| `facts_pdf_lowconf.parquet` | PDF figures nothing could check (the table has no total to add up to). Check against the source before use. |\n| `ref_states.csv`, `ref_categories.csv` | Code lists. |\n| `PROFILE.md`, `DATA_DICTIONARY.md` | Coverage and known gaps (regenerated every run); every column explained. |\n\nThe other files (`facts_raw.parquet`, `parse_state.json`, `unmapped_states.csv`, `news_snapshots.txt`, `news_rejected.txt`) are the pipeline's working state; ignore them.\nThe original PDFs and spreadsheets are in the companion dataset **crimebase-raw**: a row's `file` is `raw-<first character of file>/<file>` there.\n\n## Quick start\n```python\nimport glob, pandas as pd\nD = glob.glob('/kaggle/input/**/crime_state_year.csv', recursive=True)[0].rsplit('/', 1)[0]   # the dataset's folder, wherever Kaggle mounts it\np = pd.read_csv(f'{D}/crime_state_year.csv')\n\n# murders registered in India under the IPC, by year\nn = pd.read_csv(f'{D}/crime_india_year.csv')\nm = n[(n.scope == 'ipc') & (n.crime_head == 'Murder') & (n.metric == 'cases_registered')]\nprint(m.set_index('year').value)\n\n# where did a number come from?\ndocs = pd.read_csv(f'{D}/documents.csv')\nprint(m.merge(docs[['file', 'source_url', 'wayback_url']], on='file').iloc[0])\n\n# state by state, 2015\nst = p[(p.scope == 'ipc') & (p.crime_head == 'Murder') & (p.metric == 'cases_registered') & (p.year == 2015)]\nprint(st.nlargest(5, 'value')[['state', 'value']])\n\n# crime news: distinct events by category\ne = pd.read_parquet(f'{D}/news_events.parquet')\nprint(e.groupby('category').size().sort_values())\n```\nA worked example is in the notebook **CrimeBase quickstart**.\n\n## Why you can rely on it\n* **Sourced**: every row names its document; documents carry the original URL and the Internet Archive permalink of the exact capture.\n* **Checked**: state values are summed and compared with NCRB's own all-India row, and the districts of each state with NCRB's own state total (`qc` in `facts.parquet`; only `sum_ok` and `block_ok` rows enter the state table). Where two NCRB tables report the same figure they agree (98% of 29,000 overlapping figures).\n* **Honest**: conflicting values are kept and flagged, years are never guessed from ranges (when NCRB copies last year's title into a new file, the file name's year wins), and inferred fields (metric, category) are labelled as inferred.\n* **No redundancy**: identical files are stored once; identical facts collapse to one row.\n* **Private by design**: no FIR or victim-level data; headlines and summaries of sexual-offence and child-victim stories are withheld.\n\n## Know the limits\nReported crime is not actual crime: registration practices differ by state and year, and the move from IPC to BNS (2024 onward) needs care across years. Coverage follows what NCRB published; PDF-only tables are read from their text and kept only when their columns add up (see `PROFILE.md` for the exact map of what each year holds). News is a sample of public feeds, not a census. `scope` matters: the same head (rape, murder) appears in several table families that overlap, so never add across scopes.\n\n## Updates and credit\nRefreshed daily by an open-source pipeline (AGPL-3.0): https://github.com/chandranshB/CrimeBase. Maintained by Chandransh. If this helps your work, a citation is appreciated: *Chandransh, CrimeBase: source-cited India crime data (Kaggle / GitHub, chandranshB/CrimeBase).* Corrections are welcome on GitHub. Government data is published under India's open data policy. Place names are resolved to states with GeoNames data (CC BY 4.0), so city and district rows and news headlines carry a state even when none is printed; such rows are marked (state_inferred, state_basis).\n",
+ "resources": [
+  {
+   "path": "crime_state_year.csv",
+   "description": "The clean table: state/UT x year x crime head x measure, from NCRB tables whose state rows add up to the all-India figure. Join `file` to documents.csv for the source.",
+   "schema": {
+    "fields": [
+     {
+      "name": "state_code",
+      "type": "string",
+      "description": "ISO 3166-2:IN code of the state or union territory (MH, DL, KL ...); see ref_states.csv."
+     },
+     {
+      "name": "state",
+      "type": "string",
+      "description": "State / UT name (current names; Orissa = Odisha etc.)."
+     },
+     {
+      "name": "year",
+      "type": "numeric",
+      "description": "Calendar year the number refers to."
+     },
+     {
+      "name": "scope",
+      "type": "string",
+      "description": "Which NCRB table family the number comes from: ipc, sll, women, children, scheduled_castes, scheduled_tribes, senior_citizens, juveniles, cyber. The same head appears in several families (rape under ipc and women), so keep scope in any filter."
+     },
+     {
+      "name": "crime_head",
+      "type": "string",
+      "description": "Crime head exactly as the table prints it, parent heads first, joined by ' | ' (e.g. 'Murder (Sec.302 IPC) | A) Murder with Rape/POCSO')."
+     },
+     {
+      "name": "crime_category",
+      "type": "string",
+      "description": "Canonical category of the head (see ref_categories.csv); all_crimes = a grand total, other = no rule matched. Inferred from the head text."
+     },
+     {
+      "name": "metric",
+      "type": "string",
+      "description": "What the number counts: cases_registered, cases_chargesheeted, cases_convicted, persons_arrested, persons_chargesheeted, persons_convicted or victims."
+     },
+     {
+      "name": "value",
+      "type": "numeric",
+      "description": "The number as published."
+     },
+     {
+      "name": "disputed",
+      "type": "boolean",
+      "description": "True if another file reports a different value for the same state, year, scope, head and metric; the value shown is the one most tables agree on."
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "state_table = a row of NCRB's state-wise table (the states add up to NCRB's all-India row); district_total = NCRB's own state Total row of a district-wise table (the districts add up to it). The district tables are how 2016-2020 get states."
+     },
+     {
+      "name": "table_id",
+      "type": "string",
+      "description": "NCRB's own table number (TABLE 3A.2 ...); empty for older files that carry none."
+     },
+     {
+      "name": "file",
+      "type": "string",
+      "description": "Document id: join to documents.csv for the source URL, the Wayback permalink and the title. The original file is raw-<first character>/<file> in the crimebase-raw dataset."
+     }
+    ]
+   }
+  },
+  {
+   "path": "crime_india_year.csv",
+   "description": "The same table for all of India: national crime-head tables plus the all-India row of each state table.",
+   "schema": {
+    "fields": [
+     {
+      "name": "year",
+      "type": "numeric",
+      "description": "Calendar year the number refers to."
+     },
+     {
+      "name": "scope",
+      "type": "string",
+      "description": "NCRB table family: ipc, sll, women, children, scheduled_castes, scheduled_tribes, senior_citizens, juveniles, cyber. Families overlap, so keep scope in any filter."
+     },
+     {
+      "name": "crime_head",
+      "type": "string",
+      "description": "Crime head exactly as the table prints it, parent heads first, joined by ' | '."
+     },
+     {
+      "name": "crime_category",
+      "type": "string",
+      "description": "Canonical category of the head (see ref_categories.csv); all_crimes = a grand total. Inferred from the head text."
+     },
+     {
+      "name": "metric",
+      "type": "string",
+      "description": "cases_registered, cases_chargesheeted, cases_convicted, persons_arrested, persons_chargesheeted, persons_convicted, victims, rate (per lakh population, as published) or percentage (share of the table's total)."
+     },
+     {
+      "name": "value",
+      "type": "numeric",
+      "description": "The number as published for all of India."
+     },
+     {
+      "name": "disputed",
+      "type": "boolean",
+      "description": "True if another file reports a different value for the same year, scope, head and metric; the value shown is the one most tables agree on."
+     },
+     {
+      "name": "checked",
+      "type": "boolean",
+      "description": "True if the number is the all-India row of a state table whose states add up to it (within 0.5%). National crime-head tables (2018 onward) have no state rows to check against."
+     },
+     {
+      "name": "table_id",
+      "type": "string",
+      "description": "NCRB's own table number; empty for older files."
+     },
+     {
+      "name": "file",
+      "type": "string",
+      "description": "Document id: join to documents.csv for the source URL and Wayback permalink."
+     }
+    ]
+   }
+  },
+  {
+   "path": "documents.csv",
+   "description": "Catalogue of every source document: title, publisher, original URL, Internet Archive permalink, how many numbers it gave.",
+   "schema": {
+    "fields": [
+     {
+      "name": "file",
+      "type": "string",
+      "description": "Document id (first 16 hex characters of its SHA-256 + extension). Same bytes under several URLs share one id."
+     },
+     {
+      "name": "raw_path",
+      "type": "string",
+      "description": "Where the original file is in the crimebase-raw dataset (raw-<first character>/<file>)."
+     },
+     {
+      "name": "ext",
+      "type": "string",
+      "description": "File type: pdf, xls, xlsx, csv, zip, doc, docx."
+     },
+     {
+      "name": "bytes",
+      "type": "numeric",
+      "description": "File size in bytes."
+     },
+     {
+      "name": "publisher",
+      "type": "string",
+      "description": "Organisation that published the document."
+     },
+     {
+      "name": "title_hint",
+      "type": "string",
+      "description": "Readable guess at the title, from the file name in the URL."
+     },
+     {
+      "name": "year_hint",
+      "type": "numeric",
+      "description": "Year named in the URL, when exactly one is; empty otherwise."
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "description": "First URL the file was seen at."
+     },
+     {
+      "name": "wayback_url",
+      "type": "string",
+      "description": "Internet Archive permalink of the newest capture of these bytes; empty if only seen on a live site."
+     },
+     {
+      "name": "first_capture",
+      "type": "string",
+      "description": "Date (YYYYMMDD) of the earliest Wayback capture."
+     },
+     {
+      "name": "last_capture",
+      "type": "string",
+      "description": "Date (YYYYMMDD) of the latest Wayback capture."
+     },
+     {
+      "name": "n_urls",
+      "type": "numeric",
+      "description": "Number of distinct URLs that served these bytes."
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "facts = figures in facts.parquet (an Excel table, or a PDF table whose columns add up); facts_low_confidence = a PDF whose figures could not be checked (facts_pdf_lowconf.parquet); no_tables_found = readable but no NCRB-style table; not_parsed = a type the parser does not read yet."
+     },
+     {
+      "name": "n_facts",
+      "type": "numeric",
+      "description": "Number of numbers extracted from the file."
+     }
+    ]
+   }
+  },
+  {
+   "path": "facts.parquet",
+   "description": "Every number from NCRB's Excel tables, one per row (state, district, city, crime head), with metric, category, year, QC flag and source URL + Wayback permalink.",
+   "schema": {
+    "fields": [
+     {
+      "name": "file",
+      "type": "string",
+      "description": "Document id; see documents.csv. The original is raw-<first character>/<file> in crimebase-raw."
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "description": "URL the document was published at (original or archived page URL)."
+     },
+     {
+      "name": "sheet",
+      "type": "string",
+      "description": "Sheet name inside the workbook ('pdf' for PDF extractions)."
+     },
+     {
+      "name": "table_id",
+      "type": "string",
+      "description": "NCRB's own table number, when printed."
+     },
+     {
+      "name": "table_title",
+      "type": "string",
+      "description": "Table title as printed above the header."
+     },
+     {
+      "name": "entity_type",
+      "type": "string",
+      "description": "What the row is: state, district, city, crime_head, state_or_district or other."
+     },
+     {
+      "name": "entity",
+      "type": "string",
+      "description": "Row label exactly as printed. Totals (is_total) are labelled e.g. 'TOTAL (ALL INDIA)'."
+     },
+     {
+      "name": "state_code",
+      "type": "string",
+      "description": "ISO 3166-2:IN code when the row is a state / UT, or a city (then the state it is in; see state_inferred); empty otherwise."
+     },
+     {
+      "name": "parent_state_code",
+      "type": "string",
+      "description": "For districts and cities: the state they belong to. Printed by the table, or inferred from a place table when it printed none (state_inferred = true)."
+     },
+     {
+      "name": "state_inferred",
+      "type": "boolean",
+      "description": "True if parent_state_code / state_code was worked out from the place name (GeoNames; cities, and districts in tables without state headings) rather than printed in the table. Names shared by several states are left empty unless context settles them."
+     },
+     {
+      "name": "is_total",
+      "type": "boolean",
+      "description": "True for total rows (all-India, state, grand total). Leave them out when summing."
+     },
+     {
+      "name": "column_label",
+      "type": "string",
+      "description": "Full column header, header levels joined by ' | '. NCRB abbreviations (CR, CCS, PART ...) are kept as printed."
+     },
+     {
+      "name": "metric",
+      "type": "string",
+      "description": "What the number counts (cases_registered, persons_arrested, ... rate, percentage, population, unknown). Inferred from the header text and NCRB's own abbreviations."
+     },
+     {
+      "name": "crime_category",
+      "type": "string",
+      "description": "Canonical crime category (ref_categories.csv), judged from the crime head or header, leaf first. Inferred."
+     },
+     {
+      "name": "victim_group",
+      "type": "string",
+      "description": "Who the table is about (women, children, senior_citizens, scheduled_castes, scheduled_tribes, foreigners, juvenile_offenders), from title or header; empty if not stated."
+     },
+     {
+      "name": "year",
+      "type": "numeric",
+      "description": "Calendar year of the number; empty when the source only gives a range."
+     },
+     {
+      "name": "year_source",
+      "type": "string",
+      "description": "Where the year was read from: row, column, sheet, title or path."
+     },
+     {
+      "name": "value",
+      "type": "numeric",
+      "description": "The number as published (rates are per lakh population)."
+     },
+     {
+      "name": "format",
+      "type": "string",
+      "description": "xls for Excel tables; pdf for tables read from a PDF (those rows are in facts.parquet only if their column adds up, otherwise in facts_pdf_lowconf.parquet)."
+     },
+     {
+      "name": "wayback_timestamp",
+      "type": "string",
+      "description": "14-digit capture time of the Wayback copy the fact was read from."
+     },
+     {
+      "name": "wayback_url",
+      "type": "string",
+      "description": "Internet Archive permalink of the exact capture the fact was read from. Empty for documents fetched from a live site."
+     },
+     {
+      "name": "publisher",
+      "type": "string",
+      "description": "Organisation that published the document."
+     },
+     {
+      "name": "qc",
+      "type": "string",
+      "description": "sum_ok = the state values add up (within 0.5%) to NCRB's own all-India row; block_ok = a state's districts add up to the Total row that closes them in a district-wise table; sum_mismatch = they do not; unchecked = no total to test against."
+     },
+     {
+      "name": "title_key",
+      "type": "string",
+      "description": "Table title lower-cased with numbers removed: groups the same table across years."
+     },
+     {
+      "name": "n_sources",
+      "type": "numeric",
+      "description": "How many files report a value for this exact key (entity, year, metric, column)."
+     },
+     {
+      "name": "conflict",
+      "type": "boolean",
+      "description": "True if files disagree on the value for this key; all values are kept, none is silently overwritten."
+     }
+    ]
+   }
+  },
+  {
+   "path": "facts_pdf_lowconf.parquet",
+   "description": "The same facts extracted from archived PDFs. Entity, year and value are usually right but headers can shift a column: verify against the source.",
+   "schema": {
+    "fields": [
+     {
+      "name": "file",
+      "type": "string",
+      "description": "Document id; see documents.csv. The original is raw-<first character>/<file> in crimebase-raw."
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "description": "URL the document was published at (original or archived page URL)."
+     },
+     {
+      "name": "sheet",
+      "type": "string",
+      "description": "Sheet name inside the workbook ('pdf' for PDF extractions)."
+     },
+     {
+      "name": "table_id",
+      "type": "string",
+      "description": "NCRB's own table number, when printed."
+     },
+     {
+      "name": "table_title",
+      "type": "string",
+      "description": "Table title as printed above the header."
+     },
+     {
+      "name": "entity_type",
+      "type": "string",
+      "description": "What the row is: state, district, city, crime_head, state_or_district or other."
+     },
+     {
+      "name": "entity",
+      "type": "string",
+      "description": "Row label exactly as printed. Totals (is_total) are labelled e.g. 'TOTAL (ALL INDIA)'."
+     },
+     {
+      "name": "state_code",
+      "type": "string",
+      "description": "ISO 3166-2:IN code when the row is a state / UT, or a city (then the state it is in; see state_inferred); empty otherwise."
+     },
+     {
+      "name": "parent_state_code",
+      "type": "string",
+      "description": "For districts and cities: the state they belong to. Printed by the table, or inferred from a place table when it printed none (state_inferred = true)."
+     },
+     {
+      "name": "state_inferred",
+      "type": "boolean",
+      "description": "True if parent_state_code / state_code was worked out from the place name (GeoNames; cities, and districts in tables without state headings) rather than printed in the table. Names shared by several states are left empty unless context settles them."
+     },
+     {
+      "name": "is_total",
+      "type": "boolean",
+      "description": "True for total rows (all-India, state, grand total). Leave them out when summing."
+     },
+     {
+      "name": "column_label",
+      "type": "string",
+      "description": "Full column header, header levels joined by ' | '. NCRB abbreviations (CR, CCS, PART ...) are kept as printed."
+     },
+     {
+      "name": "metric",
+      "type": "string",
+      "description": "What the number counts (cases_registered, persons_arrested, ... rate, percentage, population, unknown). Inferred from the header text and NCRB's own abbreviations."
+     },
+     {
+      "name": "crime_category",
+      "type": "string",
+      "description": "Canonical crime category (ref_categories.csv), judged from the crime head or header, leaf first. Inferred."
+     },
+     {
+      "name": "victim_group",
+      "type": "string",
+      "description": "Who the table is about (women, children, senior_citizens, scheduled_castes, scheduled_tribes, foreigners, juvenile_offenders), from title or header; empty if not stated."
+     },
+     {
+      "name": "year",
+      "type": "numeric",
+      "description": "Calendar year of the number; empty when the source only gives a range."
+     },
+     {
+      "name": "year_source",
+      "type": "string",
+      "description": "Where the year was read from: row, column, sheet, title or path."
+     },
+     {
+      "name": "value",
+      "type": "numeric",
+      "description": "The number as published (rates are per lakh population)."
+     },
+     {
+      "name": "format",
+      "type": "string",
+      "description": "xls for Excel tables; pdf for tables read from a PDF (those rows are in facts.parquet only if their column adds up, otherwise in facts_pdf_lowconf.parquet)."
+     },
+     {
+      "name": "wayback_timestamp",
+      "type": "string",
+      "description": "14-digit capture time of the Wayback copy the fact was read from."
+     },
+     {
+      "name": "wayback_url",
+      "type": "string",
+      "description": "Internet Archive permalink of the exact capture the fact was read from. Empty for documents fetched from a live site."
+     },
+     {
+      "name": "publisher",
+      "type": "string",
+      "description": "Organisation that published the document."
+     },
+     {
+      "name": "qc",
+      "type": "string",
+      "description": "sum_ok = the state values add up (within 0.5%) to NCRB's own all-India row; block_ok = a state's districts add up to the Total row that closes them in a district-wise table; sum_mismatch = they do not; unchecked = no total to test against."
+     },
+     {
+      "name": "title_key",
+      "type": "string",
+      "description": "Table title lower-cased with numbers removed: groups the same table across years."
+     },
+     {
+      "name": "n_sources",
+      "type": "numeric",
+      "description": "How many files report a value for this exact key (entity, year, metric, column)."
+     },
+     {
+      "name": "conflict",
+      "type": "boolean",
+      "description": "True if files disagree on the value for this key; all values are kept, none is silently overwritten."
+     }
+    ]
+   }
+  },
+  {
+   "path": "news.parquet",
+   "description": "Crime stories from Indian news feeds: link, headline and one-line summary (withheld for sensitive stories), category, state, district, victim group, stage, event cluster.",
+   "schema": {
+    "fields": [
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Article URL on the publisher's site (tracking parameters removed)."
+     },
+     {
+      "name": "domain",
+      "type": "string",
+      "description": "Publisher's domain."
+     },
+     {
+      "name": "publisher",
+      "type": "string",
+      "description": "Outlet name."
+     },
+     {
+      "name": "source_feed",
+      "type": "string",
+      "description": "RSS feed the article was found in."
+     },
+     {
+      "name": "archived_snapshot",
+      "type": "string",
+      "description": "For stories found in an archived copy of a feed: the Wayback permalink of that copy; empty for live reads."
+     },
+     {
+      "name": "published",
+      "type": "string",
+      "description": "Publication date, YYYY-MM-DD."
+     },
+     {
+      "name": "category",
+      "type": "string",
+      "description": "Crime category (ref_categories.csv)."
+     },
+     {
+      "name": "victim_group",
+      "type": "string",
+      "description": "women, children, senior_citizens, scheduled_castes, scheduled_tribes, foreigners or juvenile_offenders; empty if not stated."
+     },
+     {
+      "name": "state_code",
+      "type": "string",
+      "description": "ISO 3166-2:IN code of the state the story happened in. Worked out from a state or from any town, city or district named in the headline (a place shared by several states is skipped unless the headline settles it); empty otherwise."
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "The town, city or district named in the headline that the state was worked out from; empty if none was named."
+     },
+     {
+      "name": "district",
+      "type": "string",
+      "description": "Set when that place is a district (or a district-level city) in the resolved state."
+     },
+     {
+      "name": "state_basis",
+      "type": "string",
+      "description": "How state_code was found: headline (a state or place named in it), feed (the section feed is about one state or city; weaker) or llm (the AI pass). Empty when no state could be told."
+     },
+     {
+      "name": "stage",
+      "type": "string",
+      "description": "Where the story sits in the criminal process: incident, arrest, investigation, trial, verdict. Filled only by the AI pass."
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "description": "Headline. Withheld (empty) for sexual-offence and child-victim stories."
+     },
+     {
+      "name": "summary",
+      "type": "string",
+      "description": "The feed's own one-line summary, as syndicated by the publisher. Withheld with the headline."
+     },
+     {
+      "name": "sig",
+      "type": "string",
+      "description": "Hashed headline words used to find duplicate reports."
+     },
+     {
+      "name": "labeller",
+      "type": "string",
+      "description": "rules (keyword classifier) or llm (a language model also read the headline and judged it)."
+     },
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Reports of the same event share a cluster_id. Count distinct values for incidents."
+     },
+     {
+      "name": "archive_url",
+      "type": "string",
+      "description": "Link that opens the newest Internet Archive capture of the article if one exists (otherwise the archive offers to save it)."
+     }
+    ]
+   }
+  },
+  {
+   "path": "news_events.parquet",
+   "description": "One row per distinct news event, with how many outlets reported it.",
+   "schema": {
+    "fields": [
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Event id (same as news.parquet)."
+     },
+     {
+      "name": "first_published",
+      "type": "string",
+      "description": "Date of the earliest report, YYYY-MM-DD."
+     },
+     {
+      "name": "last_published",
+      "type": "string",
+      "description": "Date of the latest report."
+     },
+     {
+      "name": "category",
+      "type": "string",
+      "description": "Most common category among the reports."
+     },
+     {
+      "name": "state_code",
+      "type": "string",
+      "description": "Most common state among the reports."
+     },
+     {
+      "name": "district",
+      "type": "string",
+      "description": "Most common district."
+     },
+     {
+      "name": "victim_group",
+      "type": "string",
+      "description": "Most common victim group."
+     },
+     {
+      "name": "stage",
+      "type": "string",
+      "description": "Furthest stage the coverage reached."
+     },
+     {
+      "name": "n_articles",
+      "type": "numeric",
+      "description": "Reports of the event."
+     },
+     {
+      "name": "n_publishers",
+      "type": "numeric",
+      "description": "Distinct outlets that reported it."
+     },
+     {
+      "name": "publishers",
+      "type": "string",
+      "description": "Outlet names, comma-separated."
+     },
+     {
+      "name": "example_url",
+      "type": "string",
+      "description": "URL of one report."
+     }
+    ]
+   }
+  },
+  {
+   "path": "ref_states.csv",
+   "description": "ISO 3166-2:IN state / UT codes used in the state_code columns.",
+   "schema": {
+    "fields": [
+     {
+      "name": "state_code",
+      "type": "string",
+      "description": "ISO 3166-2:IN two-letter alpha code for the state or union territory (e.g. MH, DL, KL)."
+     },
+     {
+      "name": "state",
+      "type": "string",
+      "description": "Full standardized name of the state or union territory (e.g. Maharashtra, Delhi, Kerala)."
+     }
+    ]
+   }
+  },
+  {
+   "path": "ref_categories.csv",
+   "description": "The crime category vocabulary with a one-line definition each.",
+   "schema": {
+    "fields": [
+     {
+      "name": "category",
+      "type": "string",
+      "description": "Canonical crime category code used in crime_category and news category (e.g. murder, theft, sexual_offence)."
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "Scope and definition of offences included under this canonical crime category."
+     }
+    ]
+   }
+  },
+  {
+   "path": "PROFILE.md",
+   "description": "Auto-generated map of coverage and known gaps, refreshed every run."
+  },
+  {
+   "path": "DATA_DICTIONARY.md",
+   "description": "Every column and every caveat explained."
+  },
+  {
+   "path": "facts_raw.parquet",
+   "description": "Pipeline working state (parsed rows before QC and de-duplication). Not for analysis.",
+   "schema": {
+    "fields": [
+     {
+      "name": "file",
+      "type": "string",
+      "description": "Document id; see documents.csv. The original is raw-<first character>/<file> in crimebase-raw."
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "description": "URL the document was published at (original or archived page URL)."
+     },
+     {
+      "name": "sheet",
+      "type": "string",
+      "description": "Sheet name inside the workbook ('pdf' for PDF extractions)."
+     },
+     {
+      "name": "table_id",
+      "type": "string",
+      "description": "NCRB's own table number, when printed."
+     },
+     {
+      "name": "table_title",
+      "type": "string",
+      "description": "Table title as printed above the header."
+     },
+     {
+      "name": "entity_type",
+      "type": "string",
+      "description": "What the row is: state, district, city, crime_head, state_or_district or other."
+     },
+     {
+      "name": "entity",
+      "type": "string",
+      "description": "Row label exactly as printed. Totals (is_total) are labelled e.g. 'TOTAL (ALL INDIA)'."
+     },
+     {
+      "name": "state_code",
+      "type": "string",
+      "description": "ISO 3166-2:IN code when the row is a state / UT, or a city (then the state it is in; see state_inferred); empty otherwise."
+     },
+     {
+      "name": "parent_state_code",
+      "type": "string",
+      "description": "For districts and cities: the state they belong to. Printed by the table, or inferred from a place table when it printed none (state_inferred = true)."
+     },
+     {
+      "name": "is_total",
+      "type": "boolean",
+      "description": "True for total rows (all-India, state, grand total). Leave them out when summing."
+     },
+     {
+      "name": "column_label",
+      "type": "string",
+      "description": "Full column header, header levels joined by ' | '. NCRB abbreviations (CR, CCS, PART ...) are kept as printed."
+     },
+     {
+      "name": "metric",
+      "type": "string",
+      "description": "What the number counts (cases_registered, persons_arrested, ... rate, percentage, population, unknown). Inferred from the header text and NCRB's own abbreviations."
+     },
+     {
+      "name": "crime_category",
+      "type": "string",
+      "description": "Canonical crime category (ref_categories.csv), judged from the crime head or header, leaf first. Inferred."
+     },
+     {
+      "name": "victim_group",
+      "type": "string",
+      "description": "Who the table is about (women, children, senior_citizens, scheduled_castes, scheduled_tribes, foreigners, juvenile_offenders), from title or header; empty if not stated."
+     },
+     {
+      "name": "year",
+      "type": "numeric",
+      "description": "Calendar year of the number; empty when the source only gives a range."
+     },
+     {
+      "name": "year_source",
+      "type": "string",
+      "description": "Where the year was read from: row, column, sheet, title or path."
+     },
+     {
+      "name": "value",
+      "type": "numeric",
+      "description": "The number as published (rates are per lakh population)."
+     },
+     {
+      "name": "format",
+      "type": "string",
+      "description": "xls for Excel tables; pdf for tables read from a PDF (those rows are in facts.parquet only if their column adds up, otherwise in facts_pdf_lowconf.parquet)."
+     },
+     {
+      "name": "wayback_timestamp",
+      "type": "string",
+      "description": "14-digit capture time of the Wayback copy the fact was read from."
+     },
+     {
+      "name": "wayback_url",
+      "type": "string",
+      "description": "Internet Archive permalink of the exact capture the fact was read from. Empty for documents fetched from a live site."
+     },
+     {
+      "name": "publisher",
+      "type": "string",
+      "description": "Organisation that published the document."
+     }
+    ]
+   }
+  },
+  {
+   "path": "parse_state.json",
+   "description": "Pipeline working state: which source files have been parsed, and with which parser version."
+  },
+  {
+   "path": "unmapped_states.csv",
+   "description": "Diagnostic: state-table row labels the parser could not map to a state, with counts.",
+   "schema": {
+    "fields": [
+     {
+      "name": "entity",
+      "type": "string",
+      "description": "State / UT row label as printed in raw NCRB tables that could not be mapped to an ISO 3166-2:IN code."
+     },
+     {
+      "name": "count",
+      "type": "numeric",
+      "description": "Frequency count of how many times this unmapped label appeared across all parsed tables."
+     }
+    ]
+   }
+  },
+  {
+   "path": "news_snapshots.txt",
+   "description": "Pipeline working state: archived news-feed snapshots already read."
+  },
+  {
+   "path": "news_rejected.txt",
+   "description": "Pipeline working state: article URLs judged not to be crime stories."
+  }
+ ]
+}

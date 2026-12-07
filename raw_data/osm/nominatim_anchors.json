@@ -1,0 +1,108 @@
+{
+  "vidyagiri_bagalkot": [
+    {
+      "place_id": 246607676,
+      "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1472243519,
+      "lat": "16.1786342",
+      "lon": "75.6575216",
+      "category": "place",
+      "type": "suburb",
+      "place_rank": 19,
+      "importance": 0.14671811474784463,
+      "addresstype": "suburb",
+      "name": "Vidyagiri",
+      "display_name": "Vidyagiri, Bagalkote, Bagalakote taluk, Bagalkote, Karnataka, 587104, India",
+      "address": {
+        "suburb": "Vidyagiri",
+        "city": "Bagalkote",
+        "county": "Bagalakote taluk",
+        "state_district": "Bagalkote",
+        "state": "Karnataka",
+        "ISO3166-2-lvl4": "IN-KA",
+        "postcode": "587104",
+        "country": "India",
+        "country_code": "in"
+      },
+      "boundingbox": [
+        "16.1586342",
+        "16.1986342",
+        "75.6375216",
+        "75.6775216"
+      ]
+    }
+  ],
+  "bec_bagalkot": [
+    {
+      "place_id": 248268999,
+      "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1467561754,
+      "lat": "16.1719529",
+      "lon": "75.6612221",
+      "category": "tourism",
+      "type": "hostel",
+      "place_rank": 30,
+      "importance": 5.144808117795098e-05,
+      "addresstype": "tourism",
+      "name": "Basaveshwar Engineering college womens new hostel",
+      "display_name": "Basaveshwar Engineering college womens new hostel, Bahanpur - Gadankeri Highway, Vidyagiri, Bagalkote, Bagalakote taluk, Bagalkote, Karnataka, 587102, India",
+      "address": {
+        "tourism": "Basaveshwar Engineering college womens new hostel",
+        "road": "Bahanpur - Gadankeri Highway",
+        "suburb": "Vidyagiri",
+        "city": "Bagalkote",
+        "county": "Bagalakote taluk",
+        "state_district": "Bagalkote",
+        "state": "Karnataka",
+        "ISO3166-2-lvl4": "IN-KA",
+        "postcode": "587102",
+        "country": "India",
+        "country_code": "in"
+      },
+      "boundingbox": [
+        "16.1719029",
+        "16.1720029",
+        "75.6611721",
+        "75.6612721"
+      ]
+    }
+  ],
+  "navanagar_bagalkot": [],
+  "bagalkot_city": [
+    {
+      "place_id": 248026244,
+      "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 655264380,
+      "lat": "16.1793224",
+      "lon": "75.6999315",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.30723887866744215,
+      "addresstype": "railway",
+      "name": "Bagalkot",
+      "display_name": "Bagalkot, Station Road, Bagalkote, Bagalakote taluk, Bagalkote, Karnataka, 587103, India",
+      "address": {
+        "railway": "Bagalkot",
+        "road": "Station Road",
+        "city": "Bagalkote",
+        "county": "Bagalakote taluk",
+        "state_district": "Bagalkote",
+        "state": "Karnataka",
+        "ISO3166-2-lvl4": "IN-KA",
+        "postcode": "587103",
+        "country": "India",
+        "country_code": "in"
+      },
+      "boundingbox": [
+        "16.1743224",
+        "16.1843224",
+        "75.6949315",
+        "75.7049315"
+      ]
+    }
+  ]
+}

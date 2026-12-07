@@ -1,0 +1,980 @@
+{
+  "District-wise Crimes against Women": [
+    {
+      "title": [
+        "Year-wise Details of Pit-Head Closing Stock of Lignite in the States from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420976
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Pit-Head Closing Stock of Raw Coal in the States from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420972
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Company-wise Details of Despatch of Non Coking Coal by Grades during 2024-25"
+      ],
+      "nid": [
+        605420968
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Company-wise Details of Despatch of Coking Coal by Grades during 2024-25"
+      ],
+      "nid": [
+        605420962
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State/UT-wise Details of Despatch of Raw Coal by Type from 2022-23 to 2024-25"
+      ],
+      "nid": [
+        605420945
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Lignite Despatch in India from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420936
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Raw Coal Despatch in India from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420918
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Production of Raw Coal from Open Cast and Under Ground Mines from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420912
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Type-wise Details of Production of Coking Coal and Non-Coking Coal by Grade in India from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420895
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Company-wise Details of Raw Coal Production of Non-coking Coal by Grades during 2024-25"
+      ],
+      "nid": [
+        605420877
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Company-wise Details of Production of Coking Coal by Grades during 2024-25"
+      ],
+      "nid": [
+        605420863
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State/UT-wise Details of Production of Raw Coal by Types from 2022-23 to 2024-25"
+      ],
+      "nid": [
+        605420851
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Lignite Production in States from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420844
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Raw Coal Production in States from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420843
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Production of Different Type of Raw Coal and Lignite from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420841
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Size wise Sanction 2025-26"
+      ],
+      "nid": [
+        605419223
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Industry Wise Performance 2025-26"
+      ],
+      "nid": [
+        605419199
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State-wise Data of Second Census of Water Bodies - UTTAR PRADESH"
+      ],
+      "nid": [
+        605398458
+      ],
+      "index_name": null,
+      "datafile_url": [
+        "https://mowr.nic.in/irrigationcensus/OGD/WB2/WB2_WATERBODYSCHEDULE_UTTAR_PRADESH.csv"
+      ],
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State-wise Data of Second Census of Water Bodies - TRIPURA"
+      ],
+      "nid": [
+        605398450
+      ],
+      "index_name": null,
+      "datafile_url": [
+        "https://mowr.nic.in/irrigationcensus/OGD/WB2/WB2_WATERBODYSCHEDULE_TRIPURA.csv"
+      ],
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State-wise Data of Second Census of Water Bodies -  TELANGANA"
+      ],
+      "nid": [
+        605398445
+      ],
+      "index_name": null,
+      "datafile_url": [
+        "https://mowr.nic.in/irrigationcensus/OGD/WB2/WB2_WATERBODYSCHEDULE_TELEGANA.csv"
+      ],
+      "field_datafile_url": null,
+      "external_ws_url": null
+    }
+  ],
+  "District wise Crime": [
+    {
+      "title": [
+        "CRIME REVIEW FOR THE MONTH OF OCTOBER 2026"
+      ],
+      "nid": [
+        605427384
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Pit-Head Closing Stock of Lignite in the States from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420976
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Pit-Head Closing Stock of Raw Coal in the States from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420972
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Company-wise Details of Despatch of Non Coking Coal by Grades during 2024-25"
+      ],
+      "nid": [
+        605420968
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Company-wise Details of Despatch of Coking Coal by Grades during 2024-25"
+      ],
+      "nid": [
+        605420962
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State/UT-wise Details of Despatch of Raw Coal by Type from 2022-23 to 2024-25"
+      ],
+      "nid": [
+        605420945
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Lignite Despatch in India from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420936
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Raw Coal Despatch in India from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420918
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Production of Raw Coal from Open Cast and Under Ground Mines from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420912
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Type-wise Details of Production of Coking Coal and Non-Coking Coal by Grade in India from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420895
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Company-wise Details of Raw Coal Production of Non-coking Coal by Grades during 2024-25"
+      ],
+      "nid": [
+        605420877
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Company-wise Details of Production of Coking Coal by Grades during 2024-25"
+      ],
+      "nid": [
+        605420863
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State/UT-wise Details of Production of Raw Coal by Types from 2022-23 to 2024-25"
+      ],
+      "nid": [
+        605420851
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Lignite Production in States from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420844
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Raw Coal Production in States from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420843
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Production of Different Type of Raw Coal and Lignite from 2015-16 to 2024-25"
+      ],
+      "nid": [
+        605420841
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Size wise Sanction 2025-26"
+      ],
+      "nid": [
+        605419223
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Industry Wise Performance 2025-26"
+      ],
+      "nid": [
+        605419199
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State-wise Data of Second Census of Water Bodies - UTTAR PRADESH"
+      ],
+      "nid": [
+        605398458
+      ],
+      "index_name": null,
+      "datafile_url": [
+        "https://mowr.nic.in/irrigationcensus/OGD/WB2/WB2_WATERBODYSCHEDULE_UTTAR_PRADESH.csv"
+      ],
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State-wise Data of Second Census of Water Bodies - TRIPURA"
+      ],
+      "nid": [
+        605398450
+      ],
+      "index_name": null,
+      "datafile_url": [
+        "https://mowr.nic.in/irrigationcensus/OGD/WB2/WB2_WATERBODYSCHEDULE_TRIPURA.csv"
+      ],
+      "field_datafile_url": null,
+      "external_ws_url": null
+    }
+  ],
+  "Crime against Women Karnataka": [
+    {
+      "title": [
+        "CRIME REVIEW FOR THE MONTH OF OCTOBER 2026"
+      ],
+      "nid": [
+        605427384
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "CRIME REVIEW FOR THE MONTH OF SEPTEMBER 2026"
+      ],
+      "nid": [
+        605380524
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Scheme-wise Details of Total Length of Road Projects Sanctioned and Completed, including Financial Status in Belagavi District of Karnataka as on 01-12-2025"
+      ],
+      "nid": [
+        605334625
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Scheme-wise Details of Maintenance of the Roads Completed in the Belagavi District of Karnataka (In relpy to Unstarred Question as on 5th December 2025)"
+      ],
+      "nid": [
+        605334626
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Organisation-wise Number of Vacancies against Sanctioned Posts as on 30-11-2025"
+      ],
+      "nid": [
+        605334648
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Location-wise Details of Skill Training/Entrepreneurship Support Provided in Karnataka by Directorate General Resettlement (DGR) during 2024-25 and 2025-26"
+      ],
+      "nid": [
+        605334649
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State/UT-wise Details of Complaints Received and Action Taken against Officials, Contractors and Third-Party Agencies (In relpy to Unstarred Question as on 8th December 2025)"
+      ],
+      "nid": [
+        605334668
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State/UT-wise Number of Test Result and Substandard/Adulterated Ayush Medicines reported and Action taken against Manufacturers/Distributors (In relpy to Unstarred Question as on 9th December 2025)"
+      ],
+      "nid": [
+        605334688
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Product-wise Details of Requirement, Availability, Sales and Closing Stock of Fertilizers of Rabi Season in Karnataka during 2025-26"
+      ],
+      "nid": [
+        605334690
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "ULB-wise Details of Total Project Cost under Atal Mission for Rejuvenation and Urban Transformation (AMRUT) 2.0 in Karnataka (in Reply to Unstarred Question as on 15 December 2025)"
+      ],
+      "nid": [
+        605334195
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State-wise Number of Farmer ID Generated against the Target under PM Kisan Samman Nidhi as on 04-12-2025"
+      ],
+      "nid": [
+        605334221
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Sector-wise Details of Women-Led Startups Supported by Selected Alternative Investment Funds (AIFs) and Amount Invested under Fund of Funds for Startups (FFS) from 2020 to 2025"
+      ],
+      "nid": [
+        605334233
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Sector-wise Details of Women-Led Startups Selected by Incubators and Funds Approved under Startup India Seed Fund Scheme (SISFS) from 2021 to 2025"
+      ],
+      "nid": [
+        605334234
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Sector-wise Details of Amount and Number of Loans Guaranteed to Women-Led Startup Borrowers under Credit Guarantee Scheme for Startups (CGSS) from 2023 to 2025"
+      ],
+      "nid": [
+        605334235
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "ZSB-wise Details of Number of Ex-Servicemen Residing in Karnataka as on 30-06-2025"
+      ],
+      "nid": [
+        605334242
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Requirement, Availability and Sales of Fertilizers of Kharif Season in Karnataka from 2022-23 to 2025-26"
+      ],
+      "nid": [
+        605334259
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Crime Head-wise Number of Cases Registered under Crime against Children from 2021 to 2023"
+      ],
+      "nid": [
+        605334280
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State/UT-wise Number of Cases Registered under Crime against Women from 2021 to 2023"
+      ],
+      "nid": [
+        605334281
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Year-wise Details of Fund Allocation and Release and State Disaster Response Fund (SDRF) and National Disaster Response Fund (NDRF) to State Government of Karnataka from 2022-23 to 2024-25"
+      ],
+      "nid": [
+        605334291
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Force-wise Number of Women Recruited in CRPF, BSF, ITBP and SSB during 2024-25 and 2025-26"
+      ],
+      "nid": [
+        605334292
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    }
+  ],
+  "IPC crimes district": [
+    {
+      "title": [
+        "District-wise Number of Loans Sanctioned for Uttar Pradesh under Pradhan Mantri Formalisation of Micro Food Processing Enterprises (PMFME) Scheme as on 31st October 2025"
+      ],
+      "nid": [
+        605334602
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Scheme-wise Details of Total Length of Road Projects Sanctioned and Completed, including Financial Status in Belagavi District of Karnataka as on 01-12-2025"
+      ],
+      "nid": [
+        605334625
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "Scheme-wise Details of Maintenance of the Roads Completed in the Belagavi District of Karnataka (In relpy to Unstarred Question as on 5th December 2025)"
+      ],
+      "nid": [
+        605334626
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Number of Completed and Ongoing Works under Mahatma Gandhi National Rural Employment Guarantee Scheme in Bihar as on 02-12-2025"
+      ],
+      "nid": [
+        605334630
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Number of Connections under Pradhan Mantri Ujjwala Yojana (PMUY) Scheme in Maharashtra as on 01-11-2025"
+      ],
+      "nid": [
+        605334673
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Number of Functional Ayushman Arogya Mandir (Ayush) (AAM (Ayush)) under National Ayush Mission (NAM) in Kerala (In relpy to Unstarred Question as on 9th December 2025)"
+      ],
+      "nid": [
+        605334684
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State/UT-wise Number of Co-located Ayush Facilities at Primary Health Centres (PHCs), Community Health Centres (CHCs) and District Hospitals(DHs) as on 31-03-2025"
+      ],
+      "nid": [
+        605334207
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Details of Production of Coarse/Nutri Cereals in Uttar Pradesh from 2021-22 to 2023-24"
+      ],
+      "nid": [
+        605334213
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Number of Warehouses and Cold Storage Facilities under Construction under AMI and AIF in Uttar Pradesh (In relpy to Unstarred Question as on 12th December 2025)"
+      ],
+      "nid": [
+        605334226
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Number of Warehouses and Cold Storage Facilities Created/Augmented in Uttar Pradesh under AMI and AIF (In relpy to Unstarred Question as on 12th December 2025)"
+      ],
+      "nid": [
+        605334227
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "North Eastern State-wise Number of District and Product Finalized under One District One Product (ODOP) (In relpy to Unstarred Question as on 5th December 2025)"
+      ],
+      "nid": [
+        605334257
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Number of First Trimester Antenatal Registration and Institutional Deliveries Conducted in Maharashtra from 2022 to 2025"
+      ],
+      "nid": [
+        605334266
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Number of Beneficiaries Covered under Mid-Day Meal Programme/Anganwadi-Based Nutrition Support in Rural and Tribal Districts of Maharashtra during 2023-24 and 2024-25"
+      ],
+      "nid": [
+        605334273
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Details of Capacity Expansion and Market Linkage through Private Participation in Fishery Sector and Attributes in Andhra Pradesh (in reply to Unstarred Question as on 3rd December 2025)"
+      ],
+      "nid": [
+        605334276
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State/UT-wise Details of Funds Allocated and Utilized for District Mental Health Programme under Flexible Pool for Non Communicable Diseases from 2020-21 to 2024-25"
+      ],
+      "nid": [
+        605334827
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Number of Candidates Completed their Profiles and Registration Process on the PMIS Portal in the Round I and Round II of the PMIS Pilot Project in Punjab as on 30th November 2025"
+      ],
+      "nid": [
+        605334857
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State/UT-wise Number of Sanctioned Strength and Vacancy Position of Judicial Officers in District and Sub Ordinate Courts as on 01-12-2025"
+      ],
+      "nid": [
+        605334874
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Details of Entities in Pharmaceutical Sector Recognised as Startups by the Department for Promotion of Industry and Internal Trade in the State of Tamil Nadu from 2022 to 2024"
+      ],
+      "nid": [
+        605334906
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "State/UT-wise Number of Cases Pending Trial under SC/ST (Prevention of Atrocities) Act only for Crimes against Scheduled Castes/Scheduled Tribes as on 31-12-2023"
+      ],
+      "nid": [
+        605333807
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    },
+    {
+      "title": [
+        "District-wise Details of Funds Released to Private Residential School/ Institutions under Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRESHTA) (Mode-1) in Odisha from 2021-22 to 2025-26"
+      ],
+      "nid": [
+        605333823
+      ],
+      "index_name": null,
+      "datafile_url": null,
+      "field_datafile_url": null,
+      "external_ws_url": null
+    }
+  ]
+}

@@ -1,0 +1,4318 @@
+{
+  "type": "FeatureCollection",
+  "name": "SafeRoute_POI_Bagalkote",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.659199,
+          16.1743537
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1472359213",
+        "name": "Unnamed Bus Stop",
+        "poi_category": "Bus Station / Stop",
+        "poi_subcategory": "Bus Stop",
+        "locality": "Vidyagiri",
+        "latitude": 16.1743537,
+        "longitude": 75.659199,
+        "distance_from_vidyagiri_circle_m": 18.5,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1472359213",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.65917,
+          16.1744042
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711937",
+        "name": "Ashraya Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Vidayagiri, Bagalkot",
+        "latitude": 16.1744042,
+        "longitude": 75.65917,
+        "distance_from_vidyagiri_circle_m": 24.9,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711937",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6594703,
+          16.174325
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958269",
+        "name": "Union Bank of India",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "plot No.21, 19th cross, near Engineering College Circle, Vidyagiri, Vijay Nagar, Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.174325,
+        "longitude": 75.6594703,
+        "distance_from_vidyagiri_circle_m": 26.1,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958269",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6591511,
+          16.17458
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187930754",
+        "name": "State Bank of India ATM",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "ATM",
+        "locality": "Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.17458,
+        "longitude": 75.6591511,
+        "distance_from_vidyagiri_circle_m": 44.0,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187930754",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6589138,
+          16.1744655
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_2307619306",
+        "name": "Bank of India",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Vidyagiri",
+        "latitude": 16.1744655,
+        "longitude": 75.6589138,
+        "distance_from_vidyagiri_circle_m": 47.7,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/2307619306",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6587637,
+          16.1744863
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_221729027",
+        "name": "Shanti Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Vidyagiri",
+        "latitude": 16.1744863,
+        "longitude": 75.6587637,
+        "distance_from_vidyagiri_circle_m": 62.2,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/221729027",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6599204,
+          16.1737852
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711935",
+        "name": "Dr. Patil's Homeopathy Clinic",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "Vidayagiri, Bagalkot",
+        "latitude": 16.1737852,
+        "longitude": 75.6599204,
+        "distance_from_vidyagiri_circle_m": 83.9,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711935",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.659614,
+          16.173513
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187930755",
+        "name": "Axis Bank ATM",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "ATM",
+        "locality": "Shop No7 BVVS Engineering College, Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.173513,
+        "longitude": 75.659614,
+        "distance_from_vidyagiri_circle_m": 84.9,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187930755",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6594847,
+          16.1751461
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958263",
+        "name": "Dena Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Vijay Nagar, Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.1751461,
+        "longitude": 75.6594847,
+        "distance_from_vidyagiri_circle_m": 107.9,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958263",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6600201,
+          16.1732405
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958271",
+        "name": "Bank of Baroda",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.1732405,
+        "longitude": 75.6600201,
+        "distance_from_vidyagiri_circle_m": 133.7,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958271",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6596198,
+          16.1753875
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711876",
+        "name": "Yogappannavar Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Vidayagiri, Bagalkot",
+        "latitude": 16.1753875,
+        "longitude": 75.6596198,
+        "distance_from_vidyagiri_circle_m": 137.5,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711876",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6586295,
+          16.1756049
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8196805175",
+        "name": "B. V. V. Sangha Institute of Management Studies",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.1756049,
+        "longitude": 75.6586295,
+        "distance_from_vidyagiri_circle_m": 170.4,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8196805175",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6609684,
+          16.173989
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_2307728989",
+        "name": "AM Petrol pump",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Fuel",
+        "locality": "Vidyagiri",
+        "latitude": 16.173989,
+        "longitude": 75.6609684,
+        "distance_from_vidyagiri_circle_m": 183.5,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/2307728989",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.658914,
+          16.1724331
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_133340561",
+        "name": "Basaveshwara Engineering College",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Vidyagiri",
+        "latitude": 16.1724331,
+        "longitude": 75.658914,
+        "distance_from_vidyagiri_circle_m": 199.9,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/133340561",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.659136,
+          16.176134
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958260",
+        "name": "Suryodaya Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.176134,
+        "longitude": 75.659136,
+        "distance_from_vidyagiri_circle_m": 215.6,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958260",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6597072,
+          16.1722747
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8196805180",
+        "name": "Basaveshwara Engineering College",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.1722747,
+        "longitude": 75.6597072,
+        "distance_from_vidyagiri_circle_m": 219.1,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8196805180",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6602158,
+          16.1760926
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958261",
+        "name": "Federal Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.1760926,
+        "longitude": 75.6602158,
+        "distance_from_vidyagiri_circle_m": 233.8,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958261",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6597795,
+          16.1762796
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711863",
+        "name": "Sparsh Clinic",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "Vijay Nagar, Vidayagiri, Bagalkot",
+        "latitude": 16.1762796,
+        "longitude": 75.6597795,
+        "distance_from_vidyagiri_circle_m": 237.8,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711863",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6569517,
+          16.1745749
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958268",
+        "name": "Canara Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.1745749,
+        "longitude": 75.6569517,
+        "distance_from_vidyagiri_circle_m": 250.5,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958268",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.65952,
+          16.1765091
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711956",
+        "name": "Vijay Clinic",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "Vidayagiri, Bagalkot",
+        "latitude": 16.1765091,
+        "longitude": 75.65952,
+        "distance_from_vidyagiri_circle_m": 258.3,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711956",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6570276,
+          16.1730475
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_133778216",
+        "name": "BVV Sangha's campus",
+        "poi_category": "College / University",
+        "poi_subcategory": "University",
+        "locality": "Vidyagiri",
+        "latitude": 16.1730475,
+        "longitude": 75.6570276,
+        "distance_from_vidyagiri_circle_m": 271.0,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/133778216",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6613401,
+          16.1723239
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1467562243",
+        "name": "Basaveswara engineering college women's old hostel",
+        "poi_category": "College Hostel",
+        "poi_subcategory": "Student Hostel",
+        "locality": "Vidyagiri",
+        "latitude": 16.1723239,
+        "longitude": 75.6613401,
+        "distance_from_vidyagiri_circle_m": 304.4,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1467562243",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6571036,
+          16.1722914
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_220701290",
+        "name": "BEC Computer Science Dept",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Vidyagiri",
+        "latitude": 16.1722914,
+        "longitude": 75.6571036,
+        "distance_from_vidyagiri_circle_m": 313.4,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/220701290",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6563136,
+          16.1743998
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1467797550",
+        "name": "Basaveshwara School",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Vidyagiri",
+        "latitude": 16.1743998,
+        "longitude": 75.6563136,
+        "distance_from_vidyagiri_circle_m": 315.9,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1467797550",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6612221,
+          16.1719529
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1467561754",
+        "name": "Basaveshwar Engineering college womens new hostel",
+        "poi_category": "College Hostel",
+        "poi_subcategory": "Student Hostel",
+        "locality": "Vidyagiri",
+        "latitude": 16.1719529,
+        "longitude": 75.6612221,
+        "distance_from_vidyagiri_circle_m": 325.7,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1467561754",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6559527,
+          16.1747876
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_2307620317",
+        "name": "Unnamed ATM",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "ATM",
+        "locality": "Vidyagiri",
+        "latitude": 16.1747876,
+        "longitude": 75.6559527,
+        "distance_from_vidyagiri_circle_m": 359.6,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/2307620317",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6556752,
+          16.1744616
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1467797410",
+        "name": "CBSE School",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Vidyagiri",
+        "latitude": 16.1744616,
+        "longitude": 75.6556752,
+        "distance_from_vidyagiri_circle_m": 384.4,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1467797410",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.655719,
+          16.172544
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711866",
+        "name": "Kerudi Cancer Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Vidayagiri, Bagalkot",
+        "latitude": 16.172544,
+        "longitude": 75.655719,
+        "distance_from_vidyagiri_circle_m": 420.9,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711866",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6563035,
+          16.171109
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711922",
+        "name": "Patil Multispeciality Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Station Road, Kaulpet, Bagalkot",
+        "latitude": 16.171109,
+        "longitude": 75.6563035,
+        "distance_from_vidyagiri_circle_m": 466.9,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711922",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6548495,
+          16.1745344
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1467589374",
+        "name": "Basaveshwara Engineering College Boys Hostel",
+        "poi_category": "College Hostel",
+        "poi_subcategory": "Student Hostel",
+        "locality": "Vidyagiri",
+        "latitude": 16.1745344,
+        "longitude": 75.6548495,
+        "distance_from_vidyagiri_circle_m": 472.9,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1467589374",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.664107,
+          16.173279
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711970",
+        "name": "Badakali Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Vijay Nagar, Vidayagiri, Bagalkot",
+        "latitude": 16.173279,
+        "longitude": 75.664107,
+        "distance_from_vidyagiri_circle_m": 527.2,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711970",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6540663,
+          16.1747611
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1467588431",
+        "name": "Engineering College Boys Hostel",
+        "poi_category": "College Hostel",
+        "poi_subcategory": "Student Hostel",
+        "locality": "Vidyagiri",
+        "latitude": 16.1747611,
+        "longitude": 75.6540663,
+        "distance_from_vidyagiri_circle_m": 558.6,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1467588431",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6607953,
+          16.168931
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958281",
+        "name": "United Bank of India",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Navanagar Rd, Sector 4, Sector 63A, Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.168931,
+        "longitude": 75.6607953,
+        "distance_from_vidyagiri_circle_m": 608.2,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958281",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6566503,
+          16.1690952
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8196805190",
+        "name": "S B Patil Shiragumpi Pu College",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Navanagar Rd, Sector 63A, Vidayagiri, Bagalkot, Karnataka",
+        "latitude": 16.1690952,
+        "longitude": 75.6566503,
+        "distance_from_vidyagiri_circle_m": 632.4,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8196805190",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6578405,
+          16.1798428
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711903",
+        "name": "Ashwini Clinic",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "Vidayagiri, Bagalkot",
+        "latitude": 16.1798428,
+        "longitude": 75.6578405,
+        "distance_from_vidyagiri_circle_m": 645.7,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711903",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6625684,
+          16.1805022
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1467818127",
+        "name": "St Annie's Convent School",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Vidyagiri",
+        "latitude": 16.1805022,
+        "longitude": 75.6625684,
+        "distance_from_vidyagiri_circle_m": 784.7,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1467818127",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6587753,
+          16.1817923
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1474310206",
+        "name": "Unnamed Bus Stop",
+        "poi_category": "Bus Station / Stop",
+        "poi_subcategory": "Bus Stop",
+        "locality": "Vidyagiri",
+        "latitude": 16.1817923,
+        "longitude": 75.6587753,
+        "distance_from_vidyagiri_circle_m": 845.9,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1474310206",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6526296,
+          16.1686136
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_251979446",
+        "name": "Unnamed School",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Vidyagiri",
+        "latitude": 16.1686136,
+        "longitude": 75.6526296,
+        "distance_from_vidyagiri_circle_m": 942.2,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/251979446",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6589323,
+          16.1829793
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711859",
+        "name": "Siddkala Clinic",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "Vidayagiri, Bagalkot",
+        "latitude": 16.1829793,
+        "longitude": 75.6589323,
+        "distance_from_vidyagiri_circle_m": 977.0,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711859",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6598512,
+          16.1830422
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711948",
+        "name": "Dr. Hooli Sri Dhanvantari Ayurveda Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Bagalkot",
+        "latitude": 16.1830422,
+        "longitude": 75.6598512,
+        "distance_from_vidyagiri_circle_m": 985.3,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711948",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6603433,
+          16.165288
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6896421397",
+        "name": "District Hospital Blood Bank, Bagalkot",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Government Hospital",
+        "locality": "Navanagar",
+        "latitude": 16.165288,
+        "longitude": 75.6603433,
+        "distance_from_vidyagiri_circle_m": 997.5,
+        "coverage_zone": "Primary_1km",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8354236030",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6896421397",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6554231,
+          16.1658758
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_252025298",
+        "name": "Unnamed School",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Vidyagiri",
+        "latitude": 16.1658758,
+        "longitude": 75.6554231,
+        "distance_from_vidyagiri_circle_m": 1012.3,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/252025298",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6646009,
+          16.1626972
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711971",
+        "name": "Kuntoji Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.1626972,
+        "longitude": 75.6646009,
+        "distance_from_vidyagiri_circle_m": 1400.2,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711971",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6504361,
+          16.1642921
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_2372982439",
+        "name": "Unnamed Supermarket",
+        "poi_category": "Market / Shopping Area",
+        "poi_subcategory": "Supermarket",
+        "locality": "Bagalkote",
+        "latitude": 16.1642921,
+        "longitude": 75.6504361,
+        "distance_from_vidyagiri_circle_m": 1450.0,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/2372982439",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6484234,
+          16.1661038
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_2373282370",
+        "name": "Unnamed Supermarket",
+        "poi_category": "Market / Shopping Area",
+        "poi_subcategory": "Supermarket",
+        "locality": "Bagalkote",
+        "latitude": 16.1661038,
+        "longitude": 75.6484234,
+        "distance_from_vidyagiri_circle_m": 1466.5,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/2373282370",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6616748,
+          16.1605196
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958303",
+        "name": "Corporation Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Sector 25, Sector 63A, Nava Nagar, Bagalkot, Karnataka",
+        "latitude": 16.1605196,
+        "longitude": 75.6616748,
+        "distance_from_vidyagiri_circle_m": 1542.7,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958303",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.669298,
+          16.163802
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711954",
+        "name": "Charaka Clinic",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.163802,
+        "longitude": 75.669298,
+        "distance_from_vidyagiri_circle_m": 1576.3,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711954",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6727978,
+          16.1676033
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8196805192",
+        "name": "P.m.n.m. Dental College & Hospital.",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "A P M C Yard, Bagalkot, Karnataka",
+        "latitude": 16.1676033,
+        "longitude": 75.6727978,
+        "distance_from_vidyagiri_circle_m": 1620.8,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8196805192",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6671382,
+          16.1610963
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711874",
+        "name": "Boke Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.1610963,
+        "longitude": 75.6671382,
+        "distance_from_vidyagiri_circle_m": 1682.2,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711874",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.66154,
+          16.15907
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1888",
+        "name": "Navanagara PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "Not Provided in KSP Registry",
+        "latitude": 16.15907,
+        "longitude": 75.66154,
+        "distance_from_vidyagiri_circle_m": 1699.7,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8354-235323",
+        "coordinate_validation_status": "VALID_URBAN_BAGALKOTE",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.661673,
+          16.158923
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1467585255",
+        "name": "State Bank of India",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Bagalkote",
+        "latitude": 16.158923,
+        "longitude": 75.661673,
+        "distance_from_vidyagiri_circle_m": 1718.0,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1467585255",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6726612,
+          16.1650824
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_398348965",
+        "name": "S Nijalingappa Medical College",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Bagalkote",
+        "latitude": 16.1650824,
+        "longitude": 75.6726612,
+        "distance_from_vidyagiri_circle_m": 1753.5,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/398348965",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6618544,
+          16.1584604
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958312",
+        "name": "Vijaya Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Sector 25, Sector 63A, Nava Nagar, Bagalkot, Karnataka",
+        "latitude": 16.1584604,
+        "longitude": 75.6618544,
+        "distance_from_vidyagiri_circle_m": 1771.8,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958312",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.669748,
+          16.161771
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711909",
+        "name": "Sanjeevini Newlajami Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.161771,
+        "longitude": 75.669748,
+        "distance_from_vidyagiri_circle_m": 1778.6,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711909",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.66497,
+          16.158585
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_2220",
+        "name": "Bagalkot CEN Crime PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "BagalkotBagalkot",
+        "latitude": 16.158585,
+        "longitude": 75.66497,
+        "distance_from_vidyagiri_circle_m": 1840.0,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "Not Provided (Placeholder 888888888 in KSP)",
+        "coordinate_validation_status": "VALID_URBAN_BAGALKOTE",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6618454,
+          16.157656
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958315",
+        "name": "State Bank Of India",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Sector 33, Sector 63A, Nava Nagar, Bagalkot, Karnataka",
+        "latitude": 16.157656,
+        "longitude": 75.6618454,
+        "distance_from_vidyagiri_circle_m": 1860.0,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958315",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.667693,
+          16.15929
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711867",
+        "name": "Dr. Daddenavar Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.15929,
+        "longitude": 75.667693,
+        "distance_from_vidyagiri_circle_m": 1886.4,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711867",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6682007,
+          16.1593374
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711883",
+        "name": "New Shanti Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.1593374,
+        "longitude": 75.6682007,
+        "distance_from_vidyagiri_circle_m": 1908.3,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711883",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6670062,
+          16.1580657
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711915",
+        "name": "Banashankari Eye Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.1580657,
+        "longitude": 75.6670062,
+        "distance_from_vidyagiri_circle_m": 1975.3,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711915",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6744236,
+          16.1636419
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6947707822",
+        "name": "H S K Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Bagalkot",
+        "latitude": 16.1636419,
+        "longitude": 75.6744236,
+        "distance_from_vidyagiri_circle_m": 1999.8,
+        "coverage_zone": "Primary_2km",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6947707822",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6746565,
+          16.1639444
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958289",
+        "name": "HDFC Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "SN 39, WN 10, A P M C Yard, Bagalkot, Karnataka",
+        "latitude": 16.1639444,
+        "longitude": 75.6746565,
+        "distance_from_vidyagiri_circle_m": 2000.6,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958289",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6675568,
+          16.1578532
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711919",
+        "name": "Sanskruti Homeopathy Clinic",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.1578532,
+        "longitude": 75.6675568,
+        "distance_from_vidyagiri_circle_m": 2021.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711919",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6741688,
+          16.1626371
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6896421398",
+        "name": "B. V. V. Sanghas HSK Hospital Blood Bank",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Blood Bank",
+        "locality": "Navanagar, Bagalkot",
+        "latitude": 16.1626371,
+        "longitude": 75.6741688,
+        "distance_from_vidyagiri_circle_m": 2046.1,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "private",
+        "opening_hours": "24/7",
+        "phone": "8352235410",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6896421398",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.669537,
+          16.158549
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711877",
+        "name": "Shirur Memorial Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.158549,
+        "longitude": 75.669537,
+        "distance_from_vidyagiri_circle_m": 2057.2,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711877",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.67192,
+          16.15986
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1237",
+        "name": "Bagalkot Traffic PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "TAHASHILDAR OFFICE, BAGALKOT",
+        "latitude": 16.15986,
+        "longitude": 75.67192,
+        "distance_from_vidyagiri_circle_m": 2090.2,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8354-221333",
+        "coordinate_validation_status": "VALID_URBAN_BAGALKOTE",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6666965,
+          16.156754
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711869",
+        "name": "Kanbur Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.156754,
+        "longitude": 75.6666965,
+        "distance_from_vidyagiri_circle_m": 2095.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711869",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6680892,
+          16.1572091
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711945",
+        "name": "Soragavi Multispeciality Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.1572091,
+        "longitude": 75.6680892,
+        "distance_from_vidyagiri_circle_m": 2111.3,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711945",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6658953,
+          16.15563
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711938",
+        "name": "Srujan Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Nava Nagar, Bagalkot",
+        "latitude": 16.15563,
+        "longitude": 75.6658953,
+        "distance_from_vidyagiri_circle_m": 2182.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711938",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6466901,
+          16.1581444
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_252055587",
+        "name": "Unnamed School",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Bagalkote",
+        "latitude": 16.1581444,
+        "longitude": 75.6466901,
+        "distance_from_vidyagiri_circle_m": 2233.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/252055587",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6575989,
+          16.1539307
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_10758369765",
+        "name": "Sharada School",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Bagalkote",
+        "latitude": 16.1539307,
+        "longitude": 75.6575989,
+        "distance_from_vidyagiri_circle_m": 2260.7,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/10758369765",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6829205,
+          16.1727571
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8196805178",
+        "name": "Vijaya Chetana Pu College",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Bagalkot, Bagalkot, Karnataka",
+        "latitude": 16.1727571,
+        "longitude": 75.6829205,
+        "distance_from_vidyagiri_circle_m": 2531.5,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8196805178",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6750328,
+          16.1540458
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958328",
+        "name": "Basavabank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "APMC BRANCH, A P M C Yard, Bagalkot, Karnataka",
+        "latitude": 16.1540458,
+        "longitude": 75.6750328,
+        "distance_from_vidyagiri_circle_m": 2803.2,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958328",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6546229,
+          16.1485506
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_252063446",
+        "name": "Unnamed School",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Bagalkote",
+        "latitude": 16.1485506,
+        "longitude": 75.6546229,
+        "distance_from_vidyagiri_circle_m": 2894.7,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/252063446",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6798599,
+          16.1558076
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711923",
+        "name": "Malaji Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Yeswanthpur, Bengaluru",
+        "latitude": 16.1558076,
+        "longitude": 75.6798599,
+        "distance_from_vidyagiri_circle_m": 3003.4,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711923",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6795552,
+          16.1551732
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711950",
+        "name": "Shami Ayurveda Panchakarma Chikitsalaya",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "Bagalkot",
+        "latitude": 16.1551732,
+        "longitude": 75.6795552,
+        "distance_from_vidyagiri_circle_m": 3028.5,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711950",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6600032,
+          16.145954
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8196805221",
+        "name": "Minority Morarji Desai Residential Pu College for Girls",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Sector 46, Nava Nagar, Bagalkot, Karnataka",
+        "latitude": 16.145954,
+        "longitude": 75.6600032,
+        "distance_from_vidyagiri_circle_m": 3141.7,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8196805221",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6648948,
+          16.1462366
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711920",
+        "name": "Shri Guru Clinic",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "Rajiv Gandhi Colony, Bagalkot",
+        "latitude": 16.1462366,
+        "longitude": 75.6648948,
+        "distance_from_vidyagiri_circle_m": 3166.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711920",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6892336,
+          16.1743408
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_809118234",
+        "name": "Halamma Kerudi Cancer Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Bagalkote",
+        "latitude": 16.1743408,
+        "longitude": 75.6892336,
+        "distance_from_vidyagiri_circle_m": 3200.6,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "private",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/809118234",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6910466,
+          16.1788253
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6947701136",
+        "name": "Daddenevar Hospital And Research Centre",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Near Rural Police Station Laxminagar Extension",
+        "latitude": 16.1788253,
+        "longitude": 75.6910466,
+        "distance_from_vidyagiri_circle_m": 3432.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6947701136",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6914872,
+          16.1807779
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1474299419",
+        "name": "Amar Urdu School",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Bagalkote",
+        "latitude": 16.1807779,
+        "longitude": 75.6914872,
+        "distance_from_vidyagiri_circle_m": 3518.1,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1474299419",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6923716,
+          16.176543
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6938777891",
+        "name": "Nagathan Maternity and Surgical Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "OppositeDurgha Vihar, Near Railway Station",
+        "latitude": 16.176543,
+        "longitude": 75.6923716,
+        "distance_from_vidyagiri_circle_m": 3545.3,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6938777891",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6917984,
+          16.1812514
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1474293182",
+        "name": "Bagalkot Police station",
+        "poi_category": "Police Station",
+        "poi_subcategory": "Police Station",
+        "locality": "Bagalkote",
+        "latitude": 16.1812514,
+        "longitude": 75.6917984,
+        "distance_from_vidyagiri_circle_m": 3561.8,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1474293182",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.69246,
+          16.18101
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1238",
+        "name": "Bagalkot Rural PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR LAXMI NAGAR, BAGALKOT",
+        "latitude": 16.18101,
+        "longitude": 75.69246,
+        "distance_from_vidyagiri_circle_m": 3625.1,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8354-220460",
+        "coordinate_validation_status": "VALID_URBAN_BAGALKOTE",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6922527,
+          16.1848202
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711921",
+        "name": "Chincholi Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.1848202,
+        "longitude": 75.6922527,
+        "distance_from_vidyagiri_circle_m": 3715.6,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711921",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6945235,
+          16.1813539
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1474291884",
+        "name": "Vishwachetana School",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Bagalkote",
+        "latitude": 16.1813539,
+        "longitude": 75.6945235,
+        "distance_from_vidyagiri_circle_m": 3848.6,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1474291884",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6890317,
+          16.1534223
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6133162342",
+        "name": "Navanagar",
+        "poi_category": "Railway Station",
+        "poi_subcategory": "Railway Halt",
+        "locality": "Bagalkote",
+        "latitude": 16.1534223,
+        "longitude": 75.6890317,
+        "distance_from_vidyagiri_circle_m": 3929.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6133162342",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6951664,
+          16.1838368
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6947701120",
+        "name": "Yogappanavar Medical Nursing Home",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "Opposite Lion`S School, Extension",
+        "latitude": 16.1838368,
+        "longitude": 75.6951664,
+        "distance_from_vidyagiri_circle_m": 3981.0,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6947701120",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6953576,
+          16.1834245
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711964",
+        "name": "Mural Inamdar Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.1834245,
+        "longitude": 75.6953576,
+        "distance_from_vidyagiri_circle_m": 3988.7,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711964",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6948132,
+          16.1859493
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1474300807",
+        "name": "Axis Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Bagalkote",
+        "latitude": 16.1859493,
+        "longitude": 75.6948132,
+        "distance_from_vidyagiri_circle_m": 4014.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1474300807",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6956443,
+          16.1836368
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711872",
+        "name": "Dr. K M Sudhakar Rao Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.1836368,
+        "longitude": 75.6956443,
+        "distance_from_vidyagiri_circle_m": 4024.3,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711872",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6945128,
+          16.1872069
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_1474301452",
+        "name": "Government Girl's High School",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Bagalkote",
+        "latitude": 16.1872069,
+        "longitude": 75.6945128,
+        "distance_from_vidyagiri_circle_m": 4032.6,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/1474301452",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6950659,
+          16.1860229
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6938695180",
+        "name": "Shanthi Hospital, Bagalkot",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "166 A/1A, Near Old I.B, Extension Area",
+        "latitude": 16.1860229,
+        "longitude": 75.6950659,
+        "distance_from_vidyagiri_circle_m": 4043.0,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6938695180",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6960392,
+          16.1831803
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958253",
+        "name": "Axis Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "NAGAPPANA KATTE OPP.KERUDI HOSP,EXTN AREA, Kaulpet, Bagalkot, Karnataka",
+        "latitude": 16.1831803,
+        "longitude": 75.6960392,
+        "distance_from_vidyagiri_circle_m": 4052.3,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958253",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6951842,
+          16.1865756
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711934",
+        "name": "Halagali Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.1865756,
+        "longitude": 75.6951842,
+        "distance_from_vidyagiri_circle_m": 4075.3,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711934",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6962071,
+          16.1839347
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6948025010",
+        "name": "Dandin Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Extension Area,Near Lion's School",
+        "latitude": 16.1839347,
+        "longitude": 75.6962071,
+        "distance_from_vidyagiri_circle_m": 4091.0,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6948025010",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6966973,
+          16.1821179
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711885",
+        "name": "Spandana Multispeciality Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.1821179,
+        "longitude": 75.6966973,
+        "distance_from_vidyagiri_circle_m": 4093.4,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711885",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6966246,
+          16.1826592
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6950124298",
+        "name": "Vittal Eye and Skin Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Behind Food Basket Extension Area",
+        "latitude": 16.1826592,
+        "longitude": 75.6966246,
+        "distance_from_vidyagiri_circle_m": 4099.2,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6950124298",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6968234,
+          16.1821818
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958256",
+        "name": "Vijaya Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "near spandana hospital, Kaulpet, Bagalkot, Karnataka",
+        "latitude": 16.1821818,
+        "longitude": 75.6968234,
+        "distance_from_vidyagiri_circle_m": 4108.1,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958256",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.696595,
+          16.183184
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711961",
+        "name": "Kerudi Multispeciality Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.183184,
+        "longitude": 75.696595,
+        "distance_from_vidyagiri_circle_m": 4109.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711961",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.696982,
+          16.183095
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711881",
+        "name": "Dr. Halakatti Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.183095,
+        "longitude": 75.696982,
+        "distance_from_vidyagiri_circle_m": 4147.6,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711881",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.697466,
+          16.181781
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711897",
+        "name": "Drishti Super Speciality Eye Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Near Railway Station, Bagalkot",
+        "latitude": 16.181781,
+        "longitude": 75.697466,
+        "distance_from_vidyagiri_circle_m": 4165.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711897",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6972253,
+          16.1839796
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711924",
+        "name": "Dr. Subhas Patil Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.1839796,
+        "longitude": 75.6972253,
+        "distance_from_vidyagiri_circle_m": 4197.3,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711924",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6977883,
+          16.1818327
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958258",
+        "name": "Karnataka Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Kaulpet, Bagalkot, Karnataka",
+        "latitude": 16.1818327,
+        "longitude": 75.6977883,
+        "distance_from_vidyagiri_circle_m": 4200.7,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958258",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6973216,
+          16.184276
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6948622404",
+        "name": "Patil Medi-Care Multispeciality Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "OppositeSiddarameshwar Kalyan Mantap,Near Water Tank",
+        "latitude": 16.184276,
+        "longitude": 75.6973216,
+        "distance_from_vidyagiri_circle_m": 4215.8,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6948622404",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6979237,
+          16.1822037
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6944289759",
+        "name": "Shri Tulasigirish Diabetes Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Near Durga Vihar , Mahaveer Road",
+        "latitude": 16.1822037,
+        "longitude": 75.6979237,
+        "distance_from_vidyagiri_circle_m": 4223.4,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6944289759",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6980968,
+          16.182572
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6938638576",
+        "name": "Dhanush Hospital, Bagalkot",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Mahaveer Road,Near Durga Vihar Extn Area",
+        "latitude": 16.182572,
+        "longitude": 75.6980968,
+        "distance_from_vidyagiri_circle_m": 4250.2,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6938638576",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6976651,
+          16.184473
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711959",
+        "name": "Patted Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.184473,
+        "longitude": 75.6976651,
+        "distance_from_vidyagiri_circle_m": 4257.0,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711959",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.697962,
+          16.183653
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711907",
+        "name": "Chandargi Eye Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Mahaveer Road, Kaulpet, Bagalkot",
+        "latitude": 16.183653,
+        "longitude": 75.697962,
+        "distance_from_vidyagiri_circle_m": 4264.2,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711907",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6977062,
+          16.1845818
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711963",
+        "name": "Mareguddi Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.1845818,
+        "longitude": 75.6977062,
+        "distance_from_vidyagiri_circle_m": 4264.5,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711963",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.697945,
+          16.183776
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711939",
+        "name": "Dr. Kalburgi Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Station Road, Kaulpet, Bagalkot",
+        "latitude": 16.183776,
+        "longitude": 75.697945,
+        "distance_from_vidyagiri_circle_m": 4265.8,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711939",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6990611,
+          16.1797927
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_2307579379",
+        "name": "Mane Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Near Railwaystation",
+        "latitude": 16.1797927,
+        "longitude": 75.6990611,
+        "distance_from_vidyagiri_circle_m": 4295.3,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/2307579379",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6983502,
+          16.1833776
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6938760213",
+        "name": "Baragi Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Near Durga Vihar, Rajiv Ghandhi Road",
+        "latitude": 16.1833776,
+        "longitude": 75.6983502,
+        "distance_from_vidyagiri_circle_m": 4297.0,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6938760213",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.698131,
+          16.184362
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711940",
+        "name": "Shailaja Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.184362,
+        "longitude": 75.698131,
+        "distance_from_vidyagiri_circle_m": 4301.7,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711940",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.698152,
+          16.18448
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711929",
+        "name": "Kulkarni Eye Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Mahaveer Road, Kaulpet, Bagalkot",
+        "latitude": 16.18448,
+        "longitude": 75.698152,
+        "distance_from_vidyagiri_circle_m": 4307.4,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711929",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.698227,
+          16.184705
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711936",
+        "name": "B.M. Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.184705,
+        "longitude": 75.698227,
+        "distance_from_vidyagiri_circle_m": 4321.8,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711936",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6999315,
+          16.1793224
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_655264380",
+        "name": "Bagalkot",
+        "poi_category": "Railway Station",
+        "poi_subcategory": "Railway Station",
+        "locality": "Bagalkote",
+        "latitude": 16.1793224,
+        "longitude": 75.6999315,
+        "distance_from_vidyagiri_circle_m": 4380.2,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/655264380",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6999639,
+          16.1847329
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958249",
+        "name": "IDBI BANK Bagalkot",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Laxmi Complex, Station Road, TP NO 82, Ward No 10, Near vasavi talkies, Kaulpet, Bagalkot, Karnataka",
+        "latitude": 16.1847329,
+        "longitude": 75.6999639,
+        "distance_from_vidyagiri_circle_m": 4501.4,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958249",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6993222,
+          16.187122
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958240",
+        "name": "Canara Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Mahaveer Rd, Kaulpet, Bagalkot, Karnataka",
+        "latitude": 16.187122,
+        "longitude": 75.6993222,
+        "distance_from_vidyagiri_circle_m": 4512.7,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958240",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6989171,
+          16.1896211
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711889",
+        "name": "Kanthi Nursing Home",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.1896211,
+        "longitude": 75.6989171,
+        "distance_from_vidyagiri_circle_m": 4568.6,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711889",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.700066,
+          16.1886878
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958237",
+        "name": "Syndicate Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Raichur - Bagalkote Rd, Kaulpet, Bagalkot, Karnataka",
+        "latitude": 16.1886878,
+        "longitude": 75.700066,
+        "distance_from_vidyagiri_circle_m": 4645.5,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958237",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7024261,
+          16.1840984
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_475657059",
+        "name": "Bagalakote bus station",
+        "poi_category": "Bus Station / Stop",
+        "poi_subcategory": "Bus Station",
+        "locality": "Bagalkote",
+        "latitude": 16.1840984,
+        "longitude": 75.7024261,
+        "distance_from_vidyagiri_circle_m": 4738.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/475657059",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.70315,
+          16.1854764
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958246",
+        "name": "Allahabad Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "1st floor, bvv sangha complex, bus stand road Bagalkot-587101, Station Rd, Kaulpet, Bagalkot, Karnataka",
+        "latitude": 16.1854764,
+        "longitude": 75.70315,
+        "distance_from_vidyagiri_circle_m": 4851.5,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958246",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.701982,
+          16.1906227
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_7565711882",
+        "name": "Nangarani Hospital",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Hospital",
+        "locality": "Kaulpet, Bagalkot",
+        "latitude": 16.1906227,
+        "longitude": 75.701982,
+        "distance_from_vidyagiri_circle_m": 4913.8,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/7565711882",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7046401,
+          16.1834918
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_2307579869",
+        "name": "Basaveshwar Commerce College",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Bagalkote",
+        "latitude": 16.1834918,
+        "longitude": 75.7046401,
+        "distance_from_vidyagiri_circle_m": 4954.7,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/2307579869",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7047903,
+          16.1827911
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_2307579951",
+        "name": "Basaveshwar Law College",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Bagalkote",
+        "latitude": 16.1827911,
+        "longitude": 75.7047903,
+        "distance_from_vidyagiri_circle_m": 4954.8,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/2307579951",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7045367,
+          16.1867208
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958242",
+        "name": "Corporation Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "Ward No 10, Bagalkot, Karnataka",
+        "latitude": 16.1867208,
+        "longitude": 75.7045367,
+        "distance_from_vidyagiri_circle_m": 5031.2,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958242",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7056701,
+          16.1831621
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_2307579986",
+        "name": "Basaveshwar College of Pharmacy",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Bagalkote",
+        "latitude": 16.1831621,
+        "longitude": 75.7056701,
+        "distance_from_vidyagiri_circle_m": 5055.0,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/2307579986",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7059043,
+          16.1846856
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_WAY_133950955",
+        "name": "Basaveshwar College",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Bagalkote",
+        "latitude": 16.1846856,
+        "longitude": 75.7059043,
+        "distance_from_vidyagiri_circle_m": 5115.4,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/133950955",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7059144,
+          16.1858995
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8196805156",
+        "name": "Basaveshwar Arts College",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Ward No 10, Bagalkot, Karnataka",
+        "latitude": 16.1858995,
+        "longitude": 75.7059144,
+        "distance_from_vidyagiri_circle_m": 5148.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8196805156",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7052277,
+          16.1894689
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187958236",
+        "name": "Basava Bank",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "Bank",
+        "locality": "ADAT BAZAR BRANCH, Adat Bazar, Kaulpet, Bagalkot, Karnataka",
+        "latitude": 16.1894689,
+        "longitude": 75.7052277,
+        "distance_from_vidyagiri_circle_m": 5193.8,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187958236",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7065484,
+          16.1860585
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_6896421411",
+        "name": "Bagalkot Blood Bank",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Blood Bank",
+        "locality": "Hanagal Shree Kumareshwar Hospital and Research Centre, Ilkal Road",
+        "latitude": 16.1860585,
+        "longitude": 75.7065484,
+        "distance_from_vidyagiri_circle_m": 5218.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "private",
+        "opening_hours": "24/7",
+        "phone": "835220420",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/6896421411",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7067323,
+          16.1855731
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_2307580668",
+        "name": "PMNM Dental College and Hospital",
+        "poi_category": "College / University",
+        "poi_subcategory": "College",
+        "locality": "Bagalkote",
+        "latitude": 16.1855731,
+        "longitude": 75.7067323,
+        "distance_from_vidyagiri_circle_m": 5224.6,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/2307580668",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7064502,
+          16.1876639
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187985926",
+        "name": "Veterinary Polyclinic",
+        "poi_category": "Hospital / Healthcare",
+        "poi_subcategory": "Clinic",
+        "locality": "veterinary polyclinic, Bagalkot, Karnataka",
+        "latitude": 16.1876639,
+        "longitude": 75.7064502,
+        "distance_from_vidyagiri_circle_m": 5256.7,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187985926",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.70731,
+          16.18613
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_8187930752",
+        "name": "HDFC Bank ATM",
+        "poi_category": "Public Service / Commercial",
+        "poi_subcategory": "ATM",
+        "locality": "CTS No 121B S No 39, Ward 10, SNMC College Rd, Near Railway Station, Kaulpet, Bagalkot, Karnataka",
+        "latitude": 16.18613,
+        "longitude": 75.70731,
+        "distance_from_vidyagiri_circle_m": 5299.6,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/8187930752",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7081538,
+          16.1853773
+        ]
+      },
+      "properties": {
+        "poi_id": "OSM_NODE_2307580826",
+        "name": "Basaveshwar Polytechnic",
+        "poi_category": "School",
+        "poi_subcategory": "School",
+        "locality": "Bagalkote",
+        "latitude": 16.1853773,
+        "longitude": 75.7081538,
+        "distance_from_vidyagiri_circle_m": 5366.9,
+        "coverage_zone": "Secondary_City",
+        "operator_type": "Unknown",
+        "opening_hours": "Not Specified in OSM",
+        "phone": "",
+        "coordinate_validation_status": "VALID_URBAN",
+        "source_name": "OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/node/2307580826",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.655721,
+          16.1172535
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_2217",
+        "name": "Bagalkot Women PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR AMBEDKAR BHAVAN , NAVANAGARBAGALKOT DISTRICT",
+        "latitude": 16.1172535,
+        "longitude": 75.655721,
+        "distance_from_vidyagiri_circle_m": 6343.3,
+        "coverage_zone": "District_Audit_Flagged",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "Not Provided (Placeholder 888888888 in KSP)",
+        "coordinate_validation_status": "FLAGGED_SUSPECT_LEGACY_CENTROID_KSP",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.65572,
+          16.11725
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1236",
+        "name": "Bagalkot Town PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR LAXMI NAGAR BAGALKOT",
+        "latitude": 16.11725,
+        "longitude": 75.65572,
+        "distance_from_vidyagiri_circle_m": 6343.7,
+        "coverage_zone": "District_Audit_Flagged",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8354-220333",
+        "coordinate_validation_status": "FLAGGED_SUSPECT_LEGACY_CENTROID_KSP",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.49732,
+          16.20648
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1240",
+        "name": "Kaladagi PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR BUS STAND, KALADAGI",
+        "latitude": 16.20648,
+        "longitude": 75.49732,
+        "distance_from_vidyagiri_circle_m": 17661.8,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8354-240133",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.77413,
+          16.04822
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1249",
+        "name": "Guledagudda PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR KOTIKALL, GULEDAGUDD",
+        "latitude": 16.04822,
+        "longitude": 75.77413,
+        "distance_from_vidyagiri_circle_m": 18622.7,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8357-250333",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.61225,
+          16.34932
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1263",
+        "name": "Bilagi PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR GOVT. HOSPITAL BILAGI",
+        "latitude": 16.34932,
+        "longitude": 75.61225,
+        "distance_from_vidyagiri_circle_m": 20108.9,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8425-275233",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.54766,
+          16.0148
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1247",
+        "name": "Kerur PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "HUBLI ROAD, KERUR",
+        "latitude": 16.0148,
+        "longitude": 75.54766,
+        "distance_from_vidyagiri_circle_m": 21361.7,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8357-230033",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.680036,
+          15.922651
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1246",
+        "name": "Badami PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR BUS STAND BADAMI",
+        "latitude": 15.922651,
+        "longitude": 75.680036,
+        "distance_from_vidyagiri_circle_m": 28058.8,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8357-220133",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.94569,
+          16.05661
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1245",
+        "name": "Amengad PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "HUNGUND ROAD, AMINAGAD",
+        "latitude": 16.05661,
+        "longitude": 75.94569,
+        "distance_from_vidyagiri_circle_m": 33274.2,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8351-280133",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.28498,
+          16.32991
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1255",
+        "name": "Mudhol PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR SBI BANK, MUDHOL",
+        "latitude": 16.32991,
+        "longitude": 75.28498,
+        "distance_from_vidyagiri_circle_m": 43545.6,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8350-280133",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.06036,
+          16.0667
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1241",
+        "name": "Hungunda PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "OPP. GOVT. HOSPITAL, HUNGUND",
+        "latitude": 16.0667,
+        "longitude": 76.06036,
+        "distance_from_vidyagiri_circle_m": 44482.3,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8351-260333",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.22018,
+          16.09461
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1256",
+        "name": "Lokapur PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR BUS STAND, LOKAPUR",
+        "latitude": 16.09461,
+        "longitude": 75.22018,
+        "distance_from_vidyagiri_circle_m": 47728.5,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8350-240033",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.1117,
+          15.9657
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1242",
+        "name": "Ilakal PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "OPP. BUS STAND, ILKAL",
+        "latitude": 15.9657,
+        "longitude": 76.1117,
+        "distance_from_vidyagiri_circle_m": 53614.5,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8351-270333",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.111708,
+          15.965689
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_2189",
+        "name": "Ilakal Rural PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "Opp. KSRTC Bus standIlakal",
+        "latitude": 15.965689,
+        "longitude": 76.111708,
+        "distance_from_vidyagiri_circle_m": 53615.8,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "Not Provided (Placeholder 888888888 in KSP)",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.28045,
+          16.50946
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1251",
+        "name": "Jamakhandi Rural PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR APMC, JAMAKHANDI",
+        "latitude": 16.50946,
+        "longitude": 75.28045,
+        "distance_from_vidyagiri_circle_m": 54986.9,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8353-220623",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.28063,
+          16.51054
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1250",
+        "name": "Jamakhandi Town PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "KUDACHI ROAD, JAMAKHANDI",
+        "latitude": 16.51054,
+        "longitude": 75.28063,
+        "distance_from_vidyagiri_circle_m": 55054.2,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8353-220033",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.10851,
+          16.40214
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1258",
+        "name": "Mahalingapur PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR IB, MAHALINGAPUR",
+        "latitude": 16.40214,
+        "longitude": 75.10851,
+        "distance_from_vidyagiri_circle_m": 64014.5,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8350-270033",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.34659,
+          16.67259
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1254",
+        "name": "Savalgi PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "INFRONT OF POST OFFICE, SAVALAGI",
+        "latitude": 16.67259,
+        "longitude": 75.34659,
+        "distance_from_vidyagiri_circle_m": 64679.0,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8353-250033",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.12331,
+          16.47713
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1259",
+        "name": "Banahatti PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "NEAR SRA COLLEGE, BANAHATTI",
+        "latitude": 16.47713,
+        "longitude": 75.12331,
+        "distance_from_vidyagiri_circle_m": 66374.7,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8353-230292",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.05631,
+          16.49547
+        ]
+      },
+      "properties": {
+        "poi_id": "KSP_PS_1260",
+        "name": "Teradal PS",
+        "poi_category": "Police Station",
+        "poi_subcategory": "KSP Police Station",
+        "locality": "DEVARAJ NAGAR, TERDAL",
+        "latitude": 16.49547,
+        "longitude": 75.05631,
+        "distance_from_vidyagiri_circle_m": 73591.3,
+        "coverage_zone": "District_Taluk",
+        "operator_type": "government",
+        "opening_hours": "24/7",
+        "phone": "8353-255133",
+        "coordinate_validation_status": "VALID_BAGALKOT_DISTRICT_OUTSIDE_CITY",
+        "source_name": "Karnataka State Police Official API",
+        "source_url": "https://ksp.karnataka.gov.in/myform/ajax/1",
+        "retrieval_date": "2026-12-06"
+      }
+    }
+  ]
+}

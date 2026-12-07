@@ -1,0 +1,390 @@
+{
+  "type": "FeatureCollection",
+  "name": "SafeRoute_Verified_Crime_Locations",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.659264,
+          16.174199
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2026_001",
+        "crime_category": "Public Disorder / Physical Clash",
+        "crime_subtype": "Crowd Altercation & Police Lathi-Charge during Janmashtami Procession",
+        "incident_date": "2026-09-06",
+        "incident_time": "Night (Exact Hour Not Reported)",
+        "time_period": "Night",
+        "district": "Bagalkote",
+        "city": "Bagalkote",
+        "locality": "Vidyagiri Engineering College Circle",
+        "police_station": "Navanagara PS",
+        "latitude": 16.174199,
+        "longitude": 75.659264,
+        "spatial_granularity": "Landmark-Level",
+        "coordinate_source": "OSM Junction 1151522524 (Vidyagiri Circle)",
+        "severity_weight": 0.6,
+        "source_url": "https://www.siasat.com/janmashtami-celebration-turns-chaotic-in-bagalkot-3537713/",
+        "source_name": "Siasat Daily",
+        "source_publication_date": "2026-09-07",
+        "verification_status": "Media-Reported (Police Action Confirmed)",
+        "anonymized_summary": "Physical clash erupted between two youth groups over stage singing during a Janmashtami curd-pot event near Vidyagiri Engineering College Circle at night; police intervened and used mild lathi-charge to disperse the crowd."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.660343,
+          16.165288
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2026_002",
+        "crime_category": "Sexual Assault / Crime Against Women",
+        "crime_subtype": "Sexual Assault inside Government Hospital Premises (BNS Sec 64)",
+        "incident_date": "2026-05-04",
+        "incident_time": "00:00-02:00 IST",
+        "time_period": "Late Night",
+        "district": "Bagalkote",
+        "city": "Bagalkote",
+        "locality": "Bagalkot District Hospital, Navanagar",
+        "police_station": "Bagalkot Women PS",
+        "latitude": 16.165288,
+        "longitude": 75.660343,
+        "spatial_granularity": "Landmark-Level",
+        "coordinate_source": "OSM Node 6896421397 (District Hospital Campus)",
+        "severity_weight": 1.0,
+        "source_url": "https://salarnews.in/state-news/details/48923",
+        "source_name": "Salar News",
+        "source_publication_date": "2026-05-07",
+        "verification_status": "Media-Reported (FIR Registered at Women PS)",
+        "anonymized_summary": "34-year-old woman attendant staying at Bagalkot District Hospital was allegedly dragged into a washroom and sexually assaulted between midnight and 2 AM by an outsourced Group-D staff member; FIR registered at Bagalkot Women PS under BNS Sec 64, 127(2), 351(2), 352."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.660343,
+          16.165288
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2025_001",
+        "crime_category": "Kidnapping / Abduction",
+        "crime_subtype": "Newborn Infant Abduction from Hospital Ward",
+        "incident_date": "2025-06-14",
+        "incident_time": "04:00 IST",
+        "time_period": "Late Night",
+        "district": "Bagalkote",
+        "city": "Bagalkote",
+        "locality": "Bagalkot District Hospital, Navanagar",
+        "police_station": "Navanagara PS",
+        "latitude": 16.165288,
+        "longitude": 75.660343,
+        "spatial_granularity": "Landmark-Level",
+        "coordinate_source": "OSM Node 6896421397 (District Hospital Campus)",
+        "severity_weight": 0.9,
+        "source_url": "https://www.newindianexpress.com/thesundaystandard/2025/Jun/15/newborn-stolen-from-bagalkot-district-hospital-in-karnataka",
+        "source_name": "The New Indian Express",
+        "source_publication_date": "2025-06-15",
+        "verification_status": "Media-Reported (Police Investigation Confirmed)",
+        "anonymized_summary": "Unidentified woman posing as a nurse abducted a newborn infant around 4 AM from Bagalkot District Hospital ward; police teams led by Additional SP launched tracking operation."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.657064,
+          16.159114
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2026_003",
+        "crime_category": "Burglary / Theft",
+        "crime_subtype": "Commercial Jewellery Shop Burglary (Gas Cutter Break-in)",
+        "incident_date": "2026-11-06",
+        "incident_time": "02:00-04:00 IST",
+        "time_period": "Late Night",
+        "district": "Bagalkote",
+        "city": "Bagalkote",
+        "locality": "Sector 26, Navanagar",
+        "police_station": "Navanagara PS",
+        "latitude": 16.159114,
+        "longitude": 75.657064,
+        "spatial_granularity": "Locality-Level (Sector Centroid)",
+        "coordinate_source": "OSM Way 252055094 (Sector 26 Centroid)",
+        "severity_weight": 0.65,
+        "source_url": "https://english.varthabharati.in/karnataka/masked-gang-breaks-into-bagalkot-jewellery-shop-steals-silver-ornaments-worth-rs-2-crore-2288768",
+        "source_name": "Vartha Bharati",
+        "source_publication_date": "2026-11-06",
+        "verification_status": "Media-Reported (Police Investigation Confirmed)",
+        "anonymized_summary": "Three masked men broke into Om Jewellers in Sector 26, Navanagar between 2 AM and 4 AM using a gas cutter and stole ~100 kg of silver ornaments (~Rs 2 crore); Navanagar PS and forensic teams investigating CCTV."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.648513,
+          16.156759
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2025_002",
+        "crime_category": "Robbery / Chain Snatching",
+        "crime_subtype": "Motorcycle-Borne Gold Chain Snatching",
+        "incident_date": "2025-08-01",
+        "incident_time": "Broad Daylight (Exact Hour Not Reported)",
+        "time_period": "Daytime (Unspecified)",
+        "district": "Bagalkote",
+        "city": "Bagalkote",
+        "locality": "Sector 52, Navanagar",
+        "police_station": "Navanagara PS",
+        "latitude": 16.156759,
+        "longitude": 75.648513,
+        "spatial_granularity": "Locality-Level (Sector Centroid)",
+        "coordinate_source": "OSM Way 252055102 (Sector 52 Centroid)",
+        "severity_weight": 0.85,
+        "source_url": "https://www.youtube.com/watch?v=DPkIg0L3gpk&vl=en-IN",
+        "source_name": "Regional Video News Report (CCTV)",
+        "source_publication_date": "2025-08-01",
+        "verification_status": "Media-Reported (Police Complaint Filed)",
+        "anonymized_summary": "Woman sweeping outside her residence in Sector 52, Navanagar had her gold chain snatched in broad daylight by a bike-borne assailant; caught on CCTV and complaint registered at Navanagara PS."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.654414,
+          16.161593
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2025_003",
+        "crime_category": "Assault / Child Abuse",
+        "crime_subtype": "Physical Assault on Minor Inmate at Residential School (JJ Act / SC-ST Act)",
+        "incident_date": "2025-12-20",
+        "incident_time": "Not Reported by Source",
+        "time_period": "Time Not Specified",
+        "district": "Bagalkote",
+        "city": "Bagalkote",
+        "locality": "Navanagar",
+        "police_station": "Navanagara PS",
+        "latitude": 16.161593,
+        "longitude": 75.654414,
+        "spatial_granularity": "Locality-Level (Suburb Centroid)",
+        "coordinate_source": "OSM Node 2122130786 (Navanagara Suburb)",
+        "severity_weight": 0.8,
+        "source_url": "https://www.thehindu.com/news/national/karnataka/bagalkot-teacher-couple-among-others-arrested/article70422559.ece",
+        "source_name": "The Hindu",
+        "source_publication_date": "2025-12-21",
+        "verification_status": "Media-Reported (FIR & Arrests Confirmed)",
+        "anonymized_summary": "Four persons including a teacher-couple arrested for assaulting a 16-year-old mentally challenged inmate at a residential school in Navanagar under Juvenile Justice Act and SC/ST PoA Act."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.69682,
+          16.185976
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2026_004",
+        "crime_category": "Public Disorder / Riots",
+        "crime_subtype": "Stone-Pelting at Shivaji Jayanti Procession & Sec 163 BNSS Prohibitory Orders",
+        "incident_date": "2026-02-19",
+        "incident_time": "Evening / Night (Exact Hour Not Reported)",
+        "time_period": "Night",
+        "district": "Bagalkote",
+        "city": "Bagalkote",
+        "locality": "Old Bagalkot (Pankha Masjid Area); Sec 163 BNSS extended to Navanagar & Vidyagiri",
+        "police_station": "Bagalkot Town PS",
+        "latitude": 16.185976,
+        "longitude": 75.69682,
+        "spatial_granularity": "Locality-Level (Old City Area)",
+        "coordinate_source": "OSM Node 8196833517 / Kaulpet Old Town Area",
+        "severity_weight": 0.7,
+        "source_url": "https://www.thenewsminute.com/karnataka/karnataka-lathicharge-in-bagalkot-a-day-after-stones-thrown-at-shivaji-procession",
+        "source_name": "The News Minute / New Indian Express / Hindustan Times",
+        "source_publication_date": "2026-02-20",
+        "verification_status": "Media-Reported (8 Arrests & Sec 163 BNSS Confirmed)",
+        "anonymized_summary": "Stones pelted during Shivaji Jayanti procession in Old Bagalkot injuring two including the SP; 8 arrested and Section 163 BNSS prohibitory orders imposed across Old Bagalkot, Navanagar, and Vidyagiri until Feb 24."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.696,
+          16.185
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2026_005",
+        "crime_category": "Public Disorder / Riots",
+        "crime_subtype": "Recurrent Stone-Pelting on Shops & Police Lathi-Charge",
+        "incident_date": "2026-02-20",
+        "incident_time": "Not Reported by Source",
+        "time_period": "Time Not Specified",
+        "district": "Bagalkote",
+        "city": "Bagalkote",
+        "locality": "Old Bagalkot City",
+        "police_station": "Bagalkot Town PS",
+        "latitude": 16.185,
+        "longitude": 75.696,
+        "spatial_granularity": "Locality-Level (Old City Area)",
+        "coordinate_source": "Old Bagalkot / Kaulpet Commercial Core (OSM)",
+        "severity_weight": 0.65,
+        "source_url": "https://www.thenewsminute.com/karnataka/karnataka-lathicharge-in-bagalkot-a-day-after-stones-thrown-at-shivaji-procession",
+        "source_name": "The News Minute",
+        "source_publication_date": "2026-02-20",
+        "verification_status": "Media-Reported (Police Intervention Confirmed)",
+        "anonymized_summary": "Despite prohibitory orders, a group pelted stones targeting meat/butcher shops in Bagalkot city on Feb 20, prompting police lathi-charge to restore order."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.623387,
+          16.183917
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2026_006",
+        "crime_category": "Murder / Violent Crime",
+        "crime_subtype": "Fatal Assault with Deadly Weapons",
+        "incident_date": "2026-03-28",
+        "incident_time": "Not Reported by Source",
+        "time_period": "Time Not Specified",
+        "district": "Bagalkote",
+        "city": "Bagalkote",
+        "locality": "Gaddanakeri Cross",
+        "police_station": "Bagalkot Rural PS / Kaladagi PS",
+        "latitude": 16.183917,
+        "longitude": 75.623387,
+        "spatial_granularity": "Locality-Level (Gaddanakeri Node)",
+        "coordinate_source": "OSM Node 768166114 (Gaddanakeri)",
+        "severity_weight": 0.9,
+        "source_url": "https://timesofindia.indiatimes.com/city/hubballi/congress-functionary-brutally-murdered-near-bagalkot/articleshow/129869207.cms",
+        "source_name": "The Times of India",
+        "source_publication_date": "2026-03-28",
+        "verification_status": "Media-Reported (Police Case Confirmed)",
+        "anonymized_summary": "45-year-old local public representative murdered using deadly weapons near Gaddanakeri Cross on the outskirts of Bagalkote; police investigating business rivalry."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.623387,
+          16.183917
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2026_007",
+        "crime_category": "Murder / Violent Assault",
+        "crime_subtype": "Fatal Assault on Eatery Owner at Night",
+        "incident_date": "2026-09-17",
+        "incident_time": "Night (Exact Hour Not Reported)",
+        "time_period": "Night",
+        "district": "Bagalkote",
+        "city": "Bagalkote",
+        "locality": "Gaddanakeri Cross",
+        "police_station": "Kaladagi PS",
+        "latitude": 16.183917,
+        "longitude": 75.623387,
+        "spatial_granularity": "Locality-Level (Gaddanakeri Node)",
+        "coordinate_source": "OSM Node 768166114 (Gaddanakeri)",
+        "severity_weight": 0.9,
+        "source_url": "https://publictv.in/crime-news-dhaba-owner-dies-after-assault-by-parappana-agrahara-jail-warder-in-bakalkote/",
+        "source_name": "Public TV Kannada",
+        "source_publication_date": "2026-09-24",
+        "verification_status": "Media-Reported (Arrest Confirmed)",
+        "anonymized_summary": "58-year-old dhaba owner near Gaddanakeri Cross fatally assaulted on the night of Sept 17 over a food service dispute and succumbed on Sept 24; Kaladagi PS arrested the accused."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.54766,
+          16.0148
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2025_004",
+        "crime_category": "Domestic Violence / Abetment",
+        "crime_subtype": "Alleged Domestic Torture and Violent Assault Leading to Death",
+        "incident_date": "2025-10-23",
+        "incident_time": "Not Reported by Source",
+        "time_period": "Time Not Specified",
+        "district": "Bagalkote",
+        "city": "Kerur",
+        "locality": "Kerur Town",
+        "police_station": "Kerur PS",
+        "latitude": 16.0148,
+        "longitude": 75.54766,
+        "spatial_granularity": "Town-Level (Police Station Coordinate)",
+        "coordinate_source": "KSP Official Coordinate (Kerur PS)",
+        "severity_weight": 0.85,
+        "source_url": "https://www.thehindu.com/news/national/karnataka/woman-her-son-found-dead-in-bagalkot/article70193509.ece",
+        "source_name": "The Hindu",
+        "source_publication_date": "2025-10-23",
+        "verification_status": "Media-Reported (Police Case Registered)",
+        "anonymized_summary": "21-year-old woman and 3-year-old child found dead in Kerur town, Bagalkote district; family filed police complaint alleging continuous violent assault and domestic torture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.06036,
+          16.0667
+        ]
+      },
+      "properties": {
+        "crime_id": "BGK_MEDIA_2026_008",
+        "crime_category": "Sexual Harassment / Crime Against Women",
+        "crime_subtype": "Sexual Harassment of Mentally Ill Woman near Highway",
+        "incident_date": "2026-01-11",
+        "incident_time": "Not Reported by Source",
+        "time_period": "Time Not Specified",
+        "district": "Bagalkote",
+        "city": "Hungund",
+        "locality": "Sangam Cross (National Highway), Hungund Taluk",
+        "police_station": "Hungunda PS",
+        "latitude": 16.0667,
+        "longitude": 76.06036,
+        "spatial_granularity": "Taluk/Town-Level (Police Station Coordinate)",
+        "coordinate_source": "KSP Official Coordinate (Hungunda PS)",
+        "severity_weight": 0.95,
+        "source_url": "https://timesofindia.indiatimes.com/city/hubballi/mentally-ill-dalit-woman-sexually-harassed/articleshow/126468426.cms",
+        "source_name": "The Times of India",
+        "source_publication_date": "2026-01-11",
+        "verification_status": "Media-Reported (FIR & CCTV Probe Confirmed)",
+        "anonymized_summary": "40-year-old mentally ill Dalit woman reportedly sexually harassed and abandoned near National Highway at Sangam Cross; Hungunda PS registered case and launched CCTV investigation."
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "road_segments_total": 2435,
+  "road_primary_1km": 250,
+  "road_primary_2km": 858,
+  "road_secondary_city": 1577,
+  "road_hierarchy_counts": {
+    "Local / Service Road": 1424,
+    "Residential Street": 812,
+    "Secondary Road": 144,
+    "Main Road": 35,
+    "Isolated / Pedestrian Path": 20
+  },
+  "poi_total": 154,
+  "poi_category_counts": {
+    "Hospital / Healthcare": 62,
+    "Public Service / Commercial": 29,
+    "Police Station": 24,
+    "College / University": 15,
+    "School": 13,
+    "College Hostel": 4,
+    "Bus Station / Stop": 3,
+    "Market / Shopping Area": 2,
+    "Railway Station": 2
+  },
+  "ps_total_registry": 25,
+  "ksp_monthly_rows": 45,
+  "ksp_months_range": "2023-01 to 2026-10",
+  "annual_rows": 5,
+  "media_incidents_total": 17,
+  "media_incidents_geolocated": 12,
+  "media_incidents_district_unmapped": 5,
+  "ml_actual_rows": 12175,
+  "ml_synthetic_rows": 1000,
+  "risk_tier_counts_actual": {
+    "Moderate Risk": 7099,
+    "Low Risk": 4769,
+    "High Risk": 307
+  },
+  "mean_risk_by_time": {
+    "Afternoon": 32.08,
+    "Evening": 37.45,
+    "Late Night": 44.72,
+    "Morning": 31.55,
+    "Night": 41.98
+  }
+}
